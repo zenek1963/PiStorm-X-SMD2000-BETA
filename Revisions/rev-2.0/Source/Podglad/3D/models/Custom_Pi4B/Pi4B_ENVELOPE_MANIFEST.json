@@ -1,0 +1,112 @@
+{
+  "scope": "Illustrative native CAD assembly, not a component-exact Raspberry Pi PCB or approved final Z stack. Actual XY limits copied from archived official Raspberry Pi drawing/DXF audit. Port solids are conservative rectangular envelopes. No electronic circuits are implied.",
+  "source_report": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/source_release/SMD2000_R06/PISTORM_X_SMD2000_R06_4P/Kontrola/R06_MECHANICAL_INDEPENDENT_AUDIT.json",
+  "source_report_sha256": "7e05c99b48649cd39fe2718a928f907a2fbe3a89f801c8600e37c7d189ee7ed6",
+  "source_urls": {
+    "dxf": {
+      "path": "/workspace/scratch/4ef0d624887b/alfa_slim_r01/analysis/mechanics_r05/reference/RPi4B_Mechanical.dxf",
+      "sha256": "390b8a4048fb7963e3800274dc7a6a3031ad438a923f68fdb27f1f5afca40649",
+      "url": "https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008342-DS-1-raspberry-pi-4-mechanical-drawing.dxf"
+    },
+    "pdf": {
+      "path": "/workspace/scratch/4ef0d624887b/alfa_slim_r01/analysis/mechanics_r05/reference/RPi4B_Mechanical.pdf",
+      "sha256": "a5c88057563016631ebca26666fd672614fc9aaa1c59128a541612c7798e9809",
+      "url": "https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008343-DS-1-raspberry-pi-4-mechanical-drawing.pdf"
+    },
+    "current_mechanical_drawing": "https://pip-assets.raspberrypi.com/categories/559-mechanical/documents/RP-001185-MD-1-Mechanical%20Drawing.pdf",
+    "datasheet_page_7": "https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008341-DS-1-raspberry-pi-4-datasheet"
+  },
+  "pi_origin_mm": [
+    49.30033,
+    -17.845
+  ],
+  "holes_mm": {
+    "H1": [
+      52.80033,
+      34.655
+    ],
+    "H2": [
+      110.80033,
+      34.655
+    ],
+    "H3": [
+      52.80033,
+      -14.345
+    ],
+    "H4": [
+      110.80033,
+      -14.345
+    ]
+  },
+  "port_bounds_mm": [
+    {
+      "name": "USB 2",
+      "bounds_mm": [
+        119.60033,
+        -16.195,
+        137.30033,
+        -1.4949999999999974
+      ]
+    },
+    {
+      "name": "USB 3",
+      "bounds_mm": [
+        119.80033,
+        1.9050000000000011,
+        137.30033,
+        16.405
+      ]
+    },
+    {
+      "name": "RJ45",
+      "bounds_mm": [
+        115.95033000000001,
+        20.15,
+        137.30033,
+        35.660000000000004
+      ]
+    },
+    {
+      "name": "USB-C",
+      "bounds_mm": [
+        56.17533,
+        -19.095,
+        64.82533000000001,
+        -11.694999999999999
+      ]
+    },
+    {
+      "name": "micro-HDMI 0",
+      "bounds_mm": [
+        71.70033000000001,
+        -19.275,
+        78.90033,
+        -11.325
+      ]
+    },
+    {
+      "name": "micro-HDMI 1",
+      "bounds_mm": [
+        85.20033000000001,
+        -19.275,
+        92.40033,
+        -11.325
+      ]
+    },
+    {
+      "name": "AV",
+      "bounds_mm": [
+        100.30033,
+        -20.345,
+        106.30033,
+        -17.845
+      ]
+    }
+  ],
+  "facing_pcb_gap_illustrative_mm": 11.04,
+  "pi_pcb_thickness_illustrative_mm": 1.6,
+  "standoff_diameter_illustrative_mm": 5.0,
+  "step_file": "Pi4B_mechanical_envelope_11p04mm_ILLUSTRATIVE.step",
+  "step_sha256": "7e38770569b832345e6af380f95fbbf5b05cdb2afa6a37a40c9f8cac2511faeb",
+  "coordinate_note": "Model XY uses PCB X and negative PCB Y, origin (0,0), local model Z=0 at PiStorm top surface."
+}

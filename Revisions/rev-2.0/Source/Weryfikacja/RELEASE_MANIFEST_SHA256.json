@@ -1,0 +1,1316 @@
+{
+  "release": "PISTORM X SMD2000 BETA REV. 2.0",
+  "date": "2026-12-01",
+  "status": "CAD checked; prototype pending hardware and firmware tests",
+  "source_sha256": {
+    "pcb": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+    "schematic": "e8c0dab1dc816162a479f7d9a6ce95ca858d119d99673e5cc4acc143437fd3e6"
+  },
+  "files": [
+    {
+      "path": "00_CZYTAJ_NAJPIERW_PL.txt",
+      "bytes": 4920,
+      "sha256": "d6f8de3024fb49f3134298a764709c2ad8366577c60ada84ad76e5dd6a3b271a"
+    },
+    {
+      "path": "BOM/BOM_DATA.json",
+      "bytes": 12316,
+      "sha256": "507e61f255b3d6632f9a281353ede90a789d386cad3916ae84536f76bf3e8950"
+    },
+    {
+      "path": "BOM/CZYTAJ_BOM_PL.txt",
+      "bytes": 750,
+      "sha256": "01a180d45bd114cd5dc4bd874557937e9ffdb3e5a13383a80fbd3cd151fb20c7"
+    },
+    {
+      "path": "BOM/PISTORM_X_SMD2000_BETA_REV2_0_BOM.xlsx",
+      "bytes": 8891,
+      "sha256": "079ade2f2e262438b369189fb54a4d67236d94dcac8506a992e75958370651ab"
+    },
+    {
+      "path": "BOM/PISTORM_X_SMD2000_BETA_REV2_0_BOM_1PCB.csv",
+      "bytes": 6641,
+      "sha256": "9b5b0414ccee7e0ec21fc31fa7bd8aca6f6ed47e35bff63a276a837589acb12f"
+    },
+    {
+      "path": "BOM/Podglad/BOM_PREVIEW.png",
+      "bytes": 348013,
+      "sha256": "32b2aef9c48c4396b75adb29bd01ea9486d6a2267dbd7ad8325f46438bef91c0"
+    },
+    {
+      "path": "BOM/Podglad/ZWORKI_PREVIEW.png",
+      "bytes": 154636,
+      "sha256": "f64b197578a8b130d05888d2afb9fe84d4517c81e1083f05d1007ac072962182"
+    },
+    {
+      "path": "Dokumentacja/AUDYT_ELEKTRYCZNY_PCB_PL.txt",
+      "bytes": 5595,
+      "sha256": "cc6f49b2139f215ede3cb81c2dc32773cb06cb4567dcb2c0fa81b088d8093ae7"
+    },
+    {
+      "path": "Dokumentacja/ELEKTRONIKA_I_ZWORKI_PL.txt",
+      "bytes": 3709,
+      "sha256": "c549b925245433148646a391941bc21d4dfd6627db6e27abb26274f68b33f248"
+    },
+    {
+      "path": "Dokumentacja/Mechanika/PI4B_OFFICIAL_XY_REFERENCE.json",
+      "bytes": 8576,
+      "sha256": "187c70a1babfdb979168b211af469427acb56b1d911f80574ef0bb9a5745fc70"
+    },
+    {
+      "path": "Dokumentacja/Mechanika/RPi4B_Mechanical.dxf",
+      "bytes": 822959,
+      "sha256": "390b8a4048fb7963e3800274dc7a6a3031ad438a923f68fdb27f1f5afca40649"
+    },
+    {
+      "path": "Dokumentacja/Mechanika/RPi4B_Mechanical.pdf",
+      "bytes": 22819,
+      "sha256": "a5c88057563016631ebca26666fd672614fc9aaa1c59128a541612c7798e9809"
+    },
+    {
+      "path": "Dokumentacja/WSAD_BETA_DO_PRZYGOTOWANIA_PL.txt",
+      "bytes": 1856,
+      "sha256": "8a3c6e8fb518b30b44910a31022b649e947d921dec6af98c7eee341deef072c0"
+    },
+    {
+      "path": "Gerber/drills/PISTORM_X_SMD2000_BETA-NPTH-drl_map.svg",
+      "bytes": 24955,
+      "sha256": "de2e1978d40950bff2ea362a2c77cf629547df02de10c1c9b5601f134ac9b7f9"
+    },
+    {
+      "path": "Gerber/drills/PISTORM_X_SMD2000_BETA-NPTH.drl",
+      "bytes": 403,
+      "sha256": "5b7808f62caceaca7951c7e414c87f64c5719606c1cfa599e895962b648d047a"
+    },
+    {
+      "path": "Gerber/drills/PISTORM_X_SMD2000_BETA-PTH-drl_map.svg",
+      "bytes": 68587,
+      "sha256": "5ba642b39b3e107a786e01ce1eaf3039c87397ba8912741c6afc6da328b7f93d"
+    },
+    {
+      "path": "Gerber/drills/PISTORM_X_SMD2000_BETA-PTH.drl",
+      "bytes": 5335,
+      "sha256": "f3749caaabcf9942740684def2e714e5588f55842c40cc55fcc596751859a4ba"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-B_Cu.gbr",
+      "bytes": 340157,
+      "sha256": "e73d8e1bef3be2a93c9bf253f6f96036e69d4c8dbbcab0aa7c083b268e7dd53d"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-B_Mask.gbr",
+      "bytes": 8865,
+      "sha256": "c3cbbca12b4b77e5e6b0eaa1e02f9cb5b3419b249d9fd5bc4224ad40e2eb01e9"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-B_Paste.gbr",
+      "bytes": 4748,
+      "sha256": "272de95d78377b50eac8882fde60925fc1a30d21b05e3cdb5aa18f150eaf0bbd"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-B_Silkscreen.gbr",
+      "bytes": 88690,
+      "sha256": "39ea2ee0ee1d6393bc775d5289a4cd7baf2225b1a9c75ef4bd075f1abd4802c4"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-Edge_Cuts.gbr",
+      "bytes": 1234,
+      "sha256": "18aa3c163060ce03bbc6808bd2a84b405bd9f79a4314cfd75f342e60e80277d1"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-F_Cu.gbr",
+      "bytes": 306695,
+      "sha256": "fb39082bbe9f36bcb46c3de5d1b6990a7ebe75204f73fe2e031e1353b82d403a"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-F_Mask.gbr",
+      "bytes": 7804,
+      "sha256": "bd4ce36194093a75146c695c20df323214078f9c6734a7c7b5cc686814c10816"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-F_Paste.gbr",
+      "bytes": 3091,
+      "sha256": "21d4d7242973247b47fe855742f650a9941eec1e88f0b6cd2d596b80477d3540"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-F_Silkscreen.gbr",
+      "bytes": 309483,
+      "sha256": "bdcdec5e9aca50bc9488261955a194b17fd6b9b0a2508a61d4009747dc9bf4ec"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-In1_Cu.gbr",
+      "bytes": 240916,
+      "sha256": "7c5a71b9c9854c10c5dae2ca9d3c5bd2203b88dcca52eaef37f3242ca8cbc87c"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-In2_Cu.gbr",
+      "bytes": 39214,
+      "sha256": "12979f7d54106786ad3d6ee1175c7948c24fcbe080d95d37fd9cc4fc898f4ad7"
+    },
+    {
+      "path": "Gerber/gerbers/PISTORM_X_SMD2000_BETA-job.gbrjob",
+      "bytes": 3867,
+      "sha256": "2de80e416a46fa6b8223ca5110b65cd819fddb00c37f25b22156350c709595ac"
+    },
+    {
+      "path": "Historia/PISTORM_X_SMD2000_ALFA_R06_POPRZEDNI_KOMPLET.zip",
+      "bytes": 16264143,
+      "sha256": "09978d1c2830123631be09505cbdefa4083ca0a75a32990fb0cba496e739692b"
+    },
+    {
+      "path": "JLCPCB/00_CZYTAJ_PRZED_ZAMOWIENIEM.txt",
+      "bytes": 2656,
+      "sha256": "3c21bc600999db65c8be473d07a6f0f3f832351041ef0efd64382c29f9a399cb"
+    },
+    {
+      "path": "JLCPCB/PCB/PISTORM_X_SMD2000_BETA_REV2_0_GERBER.zip",
+      "bytes": 298238,
+      "sha256": "09ed3a21b36b4698cf1cc7dc4d8cf90e033c65ab041df8845082a4f1bc297fec"
+    },
+    {
+      "path": "JLCPCB/PCBA/BOM_JLCPCB_SMT.csv",
+      "bytes": 1328,
+      "sha256": "8b02d09b7701cef4a690d90b35f3f9b98d7cbe43f49a6702b6cf5f0c9fe9611d"
+    },
+    {
+      "path": "JLCPCB/PCBA/CPL_JLCPCB_SMT.csv",
+      "bytes": 809,
+      "sha256": "bc7a8c64efad0a5e8e75ac59f186393246a34ddc641ac933a0a24c2d8202b6b0"
+    },
+    {
+      "path": "JLCPCB/PCBA/MONTAZ_RECZNY_I_ZWORKI.csv",
+      "bytes": 3611,
+      "sha256": "91305922e26bbf9d6bba4803d5025a396a8cce57701e381b2971532a344d8bc6"
+    },
+    {
+      "path": "JLCPCB/SZABLON/PISTORM_X_SMD2000_BETA_REV2_0_PASTE.zip",
+      "bytes": 3094,
+      "sha256": "9e8f9fd27fc849ddcd4c7df8861bfb32f2fef230ad5eda06b18e716c62e463f6"
+    },
+    {
+      "path": "JLCPCB/UWAGI_DLA_CAM_EN.txt",
+      "bytes": 995,
+      "sha256": "f0199e44108c51f3fb9c64d32ebf71c7b91db4121e0dc6fd27c637f0db5afab2"
+    },
+    {
+      "path": "KiCad/PISTORM_X_SMD2000_BETA.kicad_pcb",
+      "bytes": 1641519,
+      "sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9"
+    },
+    {
+      "path": "KiCad/PISTORM_X_SMD2000_BETA.kicad_pro",
+      "bytes": 14655,
+      "sha256": "28f88f52f89109b88543b5b7b39b4e06fe12cb9e0abf3fc702c2c2915d190605"
+    },
+    {
+      "path": "KiCad/PISTORM_X_SMD2000_BETA.kicad_sch",
+      "bytes": 294468,
+      "sha256": "e8c0dab1dc816162a479f7d9a6ce95ca858d119d99673e5cc4acc143437fd3e6"
+    },
+    {
+      "path": "KiCad/fp-lib-table",
+      "bytes": 221,
+      "sha256": "eaa7b7e91ccd61b6abd0112366c987162ec3b984ca519b1ed401e8958c354317"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.kicad_sym",
+      "bytes": 103188,
+      "sha256": "0001d48a2c6954bd3315433bf670dfb44143a128b6661fbd3c9b0c8b846b3802"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C10_C_0805_2012Metric.kicad_mod",
+      "bytes": 3694,
+      "sha256": "1b317699dc106ab497ec09c95fc9b82e25499fca1b22c81774b75a38ca9c64da"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C1_C_0805_2012Metric.kicad_mod",
+      "bytes": 3729,
+      "sha256": "1af59652a8f60217778e794ed5f0789665f473159f9080cbfb476a957cd17619"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C2_CP_EIA-3216-18_Kemet-A.kicad_mod",
+      "bytes": 4083,
+      "sha256": "8e222abf89aecc9c181a0242ce1e5b8f0ac507b6b0f14afb50734abfc5fd8572"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C3_C_0805_2012Metric.kicad_mod",
+      "bytes": 3688,
+      "sha256": "9c31c35b72b65ae2b4826ddbdd59f889b5a70c6f421f60be90a99d731ae62324"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C4_C_0805_2012Metric.kicad_mod",
+      "bytes": 3688,
+      "sha256": "f24ceef7b490359e471ebc45b1b542909ad975ea99009189d14f9bc3a7acf5aa"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C5_C_0805_2012Metric.kicad_mod",
+      "bytes": 3729,
+      "sha256": "53c8c2544e6aba9112782929dd8a6e5be814e20fef8bcbd7c456bcfdf24ed5b5"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C6_C_0805_2012Metric.kicad_mod",
+      "bytes": 3688,
+      "sha256": "c37267f5d98df2a05de3a706756b6e6d6c994f7c10d864554200dcd15caf001b"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C7_C_0805_2012Metric.kicad_mod",
+      "bytes": 3695,
+      "sha256": "4b12de9e843bb52ec523b8af8515daa7bac9a2b1bc67749b075dfad28b89835f"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C8_C_0805_2012Metric.kicad_mod",
+      "bytes": 3695,
+      "sha256": "1807f91efb12aa614718594fa88007b1a61afd56c5dbc1d864858abccd35ff21"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/C9_C_0805_2012Metric.kicad_mod",
+      "bytes": 3695,
+      "sha256": "419e88952d95f47a1fa94e4378f7dd795569851e6ddcc786c495920da0ec7028"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/H1_MountingHole_2.8mm.kicad_mod",
+      "bytes": 1294,
+      "sha256": "0216706978d8dbfd6037bd2a1a75283b0666601aed2e71be1a7495d68f244c03"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/H2_MountingHole_2.8mm.kicad_mod",
+      "bytes": 1286,
+      "sha256": "f4dced8dbdf6bc61ed3a0798ecf4735c0c1974305c991cff05f6fd53566313d0"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/H3_MountingHole_2.8mm.kicad_mod",
+      "bytes": 1285,
+      "sha256": "77da4c4aebdf9fbfc0386de0346780f84ab846e2c300843aabc25117c29a6896"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/H4_MountingHole_2.8mm.kicad_mod",
+      "bytes": 1285,
+      "sha256": "30a9df56204b87b419940a7b932b65796a00dde3bc2a15fa6ef5acfd4fe27e84"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/J1_CPU_SLOT_86.kicad_mod",
+      "bytes": 18731,
+      "sha256": "5622f3e250a327f68f4baefbb62ad5e28263b4fc3db799043a513f67c538782d"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/J2_PinSocket_2x20_P2.54mm_Vertical.kicad_mod",
+      "bytes": 11924,
+      "sha256": "421b8dfec886949e60f23e2b9c7abb23c18dfda0a43aeb9666b276e69ed330b4"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/J3_PinHeader_1x06_P2.54mm_Vertical.kicad_mod",
+      "bytes": 5095,
+      "sha256": "38f0c5d64ece357971809c9b7e0a8e6b691eebdfc3ea77759a9889127f9df24f"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/J5_PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "bytes": 4334,
+      "sha256": "1539555df0817b912781c89d30ef96f97c500c8d65d88614b171721ac336e788"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP10_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4501,
+      "sha256": "f4ebbf009cf48dc6ecf3d5aed59279eee89b667ee751cb581b111f5e77fee191"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP2_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4193,
+      "sha256": "43629985506d39af2d58ebf80074b84d00d3d9f1b5016d21ce4f1d1f889e4a32"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP3_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4192,
+      "sha256": "82a07acf2396b3dcc01ecfaac038477cdea858f98db2e4b0c55ce06f6e7d5716"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP4_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4193,
+      "sha256": "d19571a8963dd3593811d687cdb1a3e472920ac0c89a6500824857d033745500"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP5_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4194,
+      "sha256": "05f0744997c74ee2dfeb3b9511437e84701f1612374ff8a66f91946f73d078da"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP6_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4499,
+      "sha256": "feb8a2f826353c3283406dfed314ecb3a1e73c58f90a901cce397f1570f48b27"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP7_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4501,
+      "sha256": "249bc4e3ea24b52268d592079c5f3d4a29d74c65255507b59026e333e0f07f71"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP8_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4499,
+      "sha256": "7ea575e96921bb561bca1d64cafec730a94c98005d1c03f07a01ce41aeb8e890"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/JP9_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+      "bytes": 4500,
+      "sha256": "6f8c7d0050e1ed0ddd6aa0f2f613b3c862e0902781decf502eff29701dd9ecfb"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/R1_R_0805_2012Metric.kicad_mod",
+      "bytes": 3637,
+      "sha256": "fec5f958a6cc97ff2e48a2cba6f7936dbaf50f1612232d7cda92c6fb1567616f"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/R2_R_0805_2012Metric.kicad_mod",
+      "bytes": 3636,
+      "sha256": "7296af6cb59fe74599e67f0d744ce1a4c7451f4a4fb442075235a60c7c8fe160"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/TP1_TestPoint_Pad_D1.0mm.kicad_mod",
+      "bytes": 1734,
+      "sha256": "4fda88d4f8f8188b1050c656610957da4554a5e7150e487e60053daab9375145"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/TP2_TestPoint_Pad_D1.0mm.kicad_mod",
+      "bytes": 1734,
+      "sha256": "fae9e1fad365b70fdecb28ad59020c02c13801b5dce2865d06cae446ab8b04da"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/TP3_TestPoint_Pad_D1.0mm.kicad_mod",
+      "bytes": 1734,
+      "sha256": "30453d8909e23d1799344cb40b87583c8b0d567118ccbbfb6bdc98c7e0119ac5"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/TP4_TestPoint_Pad_D1.0mm.kicad_mod",
+      "bytes": 1735,
+      "sha256": "002bc9415aa604b739a17fa007c8826fc28c93e718247e466545db5297086a90"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/U1_TQFP-100_14x14mm_P0.5mm.kicad_mod",
+      "bytes": 25432,
+      "sha256": "1b3ef53d7aa7f57e718e8c6a23e454a0272d7a7d45f160ba884c63eedf57ddb3"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/U2_SOT-223-3_TabPin2.kicad_mod",
+      "bytes": 4598,
+      "sha256": "748b0d9d095951ae92cefa57e48568b721fa72ef450f26a630291b29f0ba6918"
+    },
+    {
+      "path": "KiCad/libraries/PiStormXSMD2000_Beta_Local.pretty/U4_TSOP-I-48_18.4x12mm_P0.5mm.kicad_mod",
+      "bytes": 12169,
+      "sha256": "db9a2aee60010b9781ac37c515829e39b092b3d116989ea70a794915299f61dd"
+    },
+    {
+      "path": "KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "bytes": 18015,
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "path": "KiCad/models/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "bytes": 171701,
+      "sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0"
+    },
+    {
+      "path": "KiCad/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "bytes": 75616,
+      "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41"
+    },
+    {
+      "path": "KiCad/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.wrl",
+      "bytes": 41225,
+      "sha256": "5991e49d5b3fdf2a5f9af5679340b2c6489f3d29a40318262c9a9331df69777e"
+    },
+    {
+      "path": "KiCad/models/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+      "bytes": 355477,
+      "sha256": "f962eac1ed2e8bd4f18f794110047455cbd8056419cbd2b9a94e09a8bdc60158"
+    },
+    {
+      "path": "KiCad/models/GPIO_UNDERSIDE_README_PL.txt",
+      "bytes": 971,
+      "sha256": "7070e8e4fb32f765337d5661f0a459fec6b9bcb4786667d06ceee0f77cb90e70"
+    },
+    {
+      "path": "KiCad/models/LICENSE_KiCad_3D.md",
+      "bytes": 2105,
+      "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef"
+    },
+    {
+      "path": "KiCad/models/MODEL_PROVENANCE.json",
+      "bytes": 3635,
+      "sha256": "37e6b3aaf275faa4ef46b19c356e6d4d6710f93f1e44871748c03dc59c576e60"
+    },
+    {
+      "path": "KiCad/models/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "bytes": 686326,
+      "sha256": "90c80aa0b6c92e78150c007ad67241a85932133b7f705b8e5a7f85b6f0a11d7f"
+    },
+    {
+      "path": "KiCad/models/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "bytes": 362878,
+      "sha256": "b32308968ffd4e0f1977f9dbfbae4265f538e8c4b56d8e82ca2478104c3d4b55"
+    },
+    {
+      "path": "KiCad/models/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "bytes": 127494,
+      "sha256": "0660db668a3a32b983ec7b1527316a990bb26bea8773d43e2522b7f80d0f4a1f"
+    },
+    {
+      "path": "KiCad/models/README_KiCad_3D.md",
+      "bytes": 764,
+      "sha256": "3a6061a458be4f0d0f193e0d1f7884117c779774b930d30f7565879a1c473926"
+    },
+    {
+      "path": "KiCad/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "bytes": 14831,
+      "sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    },
+    {
+      "path": "KiCad/sym-lib-table",
+      "bytes": 192,
+      "sha256": "81f9c3e863486776aae2976bb603016412a0a3c03941e06be54cde6ad0e48c24"
+    },
+    {
+      "path": "Podglad/2D/PISTORM_X_SMD2000_BETA_REV2_0_BOTTOM_2D.png",
+      "bytes": 258741,
+      "sha256": "5ee34fac9a5ab492ef818780983816f5c49548c2bb2976ad86a724044160eaef"
+    },
+    {
+      "path": "Podglad/2D/PISTORM_X_SMD2000_BETA_REV2_0_BOTTOM_2D.svg",
+      "bytes": 213308,
+      "sha256": "2004879cd8d886e1d0734bb9665975881d5bda8dc86e082645c8169b4d986d26"
+    },
+    {
+      "path": "Podglad/2D/PISTORM_X_SMD2000_BETA_REV2_0_TOP_2D.png",
+      "bytes": 268681,
+      "sha256": "fa17342b80d0612d65e9aa1bd6a458299708832e225539f530b20182d10e167f"
+    },
+    {
+      "path": "Podglad/2D/PISTORM_X_SMD2000_BETA_REV2_0_TOP_2D.svg",
+      "bytes": 332844,
+      "sha256": "aa29f3f2b43e5737ecdf406db635518a5ddbdfec4d9ac26ef21269078a696d5b"
+    },
+    {
+      "path": "Podglad/3D/CZYTAJ_3D_PL.txt",
+      "bytes": 2081,
+      "sha256": "8a7f0dd933d455cebf47b32f393d29501b2135ca073c29ed01d9cd31b04afd87"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_3D_ONLY.kicad_pcb",
+      "bytes": 1641583,
+      "sha256": "3cca545101f5791c4e1599873b98b6f5f5e320d2b10446893f316ab63cbcafcc"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_3D_ONLY.kicad_pro",
+      "bytes": 14655,
+      "sha256": "28f88f52f89109b88543b5b7b39b4e06fe12cb9e0abf3fc702c2c2915d190605"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_BOTTOM_3D.log",
+      "bytes": 1591,
+      "sha256": "419f2dde736523286dfe268e44df420d4b78bd798640adff3346aa3da914ccd6"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_BOTTOM_3D.png",
+      "bytes": 452011,
+      "sha256": "08cdf608439657fbe6ae4c927286d68900615afa5c3aa9574a953cf6fc0a2951"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_3D_ONLY.kicad_pcb",
+      "bytes": 1642141,
+      "sha256": "75fae7f303f9c6194cb1e8ee30ac9e1b65aeb39ccc59ce8fd641a0a7897bd76a"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_3D_ONLY.kicad_pro",
+      "bytes": 14655,
+      "sha256": "28f88f52f89109b88543b5b7b39b4e06fe12cb9e0abf3fc702c2c2915d190605"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_TOP_3D.log",
+      "bytes": 1623,
+      "sha256": "5b95a7776220d75cff0363ab98623293401bdee98d98fce4c2359621daf9f926"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_TOP_3D.png",
+      "bytes": 178436,
+      "sha256": "d0486f87c31aa6163f789529b6fa5c6cd1c5314d1ea41f1246a9c0f8693c56a7"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_TOP_3D.log",
+      "bytes": 1591,
+      "sha256": "68a5add047f57ff0068fc5135fdb3f0a415ac9a40d4cf6c447c3c6bdf6096a3c"
+    },
+    {
+      "path": "Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_TOP_3D.png",
+      "bytes": 399644,
+      "sha256": "66629ca70b77050f481285568735d7636c5a6e0db200c1031d26b42b3e4e252f"
+    },
+    {
+      "path": "Podglad/3D/PREVIEW_MANIFEST.json",
+      "bytes": 11689,
+      "sha256": "477ffd6233824eac9b9fdb6c687ce113b0799fbc3b5de96b536a61a8192156b4"
+    },
+    {
+      "path": "Podglad/3D/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "bytes": 18015,
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "path": "Podglad/3D/models/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "bytes": 171701,
+      "sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0"
+    },
+    {
+      "path": "Podglad/3D/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "bytes": 75616,
+      "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41"
+    },
+    {
+      "path": "Podglad/3D/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.wrl",
+      "bytes": 41225,
+      "sha256": "5991e49d5b3fdf2a5f9af5679340b2c6489f3d29a40318262c9a9331df69777e"
+    },
+    {
+      "path": "Podglad/3D/models/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+      "bytes": 355477,
+      "sha256": "f962eac1ed2e8bd4f18f794110047455cbd8056419cbd2b9a94e09a8bdc60158"
+    },
+    {
+      "path": "Podglad/3D/models/Custom_Pi4B/Pi4B_ENVELOPE_MANIFEST.json",
+      "bytes": 3348,
+      "sha256": "3bf791944b3db64c6c97f8720510ae822a6e75f6bda8c5c7a70d9ffaa44c5613"
+    },
+    {
+      "path": "Podglad/3D/models/Custom_Pi4B/Pi4B_mechanical_envelope_11p04mm_ILLUSTRATIVE.step",
+      "bytes": 1083247,
+      "sha256": "7e38770569b832345e6af380f95fbbf5b05cdb2afa6a37a40c9f8cac2511faeb"
+    },
+    {
+      "path": "Podglad/3D/models/LICENSE_KiCad_3D.md",
+      "bytes": 2105,
+      "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef"
+    },
+    {
+      "path": "Podglad/3D/models/MODEL_PROVENANCE.json",
+      "bytes": 3635,
+      "sha256": "37e6b3aaf275faa4ef46b19c356e6d4d6710f93f1e44871748c03dc59c576e60"
+    },
+    {
+      "path": "Podglad/3D/models/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "bytes": 686326,
+      "sha256": "90c80aa0b6c92e78150c007ad67241a85932133b7f705b8e5a7f85b6f0a11d7f"
+    },
+    {
+      "path": "Podglad/3D/models/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "bytes": 362878,
+      "sha256": "b32308968ffd4e0f1977f9dbfbae4265f538e8c4b56d8e82ca2478104c3d4b55"
+    },
+    {
+      "path": "Podglad/3D/models/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "bytes": 127494,
+      "sha256": "0660db668a3a32b983ec7b1527316a990bb26bea8773d43e2522b7f80d0f4a1f"
+    },
+    {
+      "path": "Podglad/3D/models/README_KiCad_3D.md",
+      "bytes": 764,
+      "sha256": "3a6061a458be4f0d0f193e0d1f7884117c779774b930d30f7565879a1c473926"
+    },
+    {
+      "path": "Podglad/3D/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "bytes": 14831,
+      "sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    },
+    {
+      "path": "Podglad/PISTORM_X_SMD2000_BETA_REV2_0_MECHANIKA.json",
+      "bytes": 515,
+      "sha256": "da6a8181a9831369d9fb5312e97744aee3677e0dc9839fa69431361b546e8973"
+    },
+    {
+      "path": "Podglad/PISTORM_X_SMD2000_BETA_REV2_0_MECHANIKA.png",
+      "bytes": 391150,
+      "sha256": "272f7b722c95fffb4dbedc79736a67ce67da9459ea558c1792cfca7dd7c1b6c8"
+    },
+    {
+      "path": "Podglad/PISTORM_X_SMD2000_BETA_REV2_0_MECHANIKA.svg",
+      "bytes": 19256,
+      "sha256": "a9306d0f7729d35b75c7665c5e288502470055936eb683453175de677462163e"
+    },
+    {
+      "path": "Podglad/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_MECHANIKA_3D.png",
+      "bytes": 208135,
+      "sha256": "f92dde48dbcd2a3cd97b6200b38384e12f334324983557fd1ed5c336594fcfa7"
+    },
+    {
+      "path": "Podglad/PISTORM_X_SMD2000_BETA_REV2_0_PODGLAD_3D.png",
+      "bytes": 806425,
+      "sha256": "9874c1b3066cc9c2ce628c263b7493c9598e0d6ae185c04b369edf08c4ec7e02"
+    },
+    {
+      "path": "Schemat/PISTORM_X_SMD2000_BETA_REV2_0_SCHEMAT.pdf",
+      "bytes": 491624,
+      "sha256": "09960bf4b14ff2103b77d5578adedb5c216683961525fc9a904b9c2b7a28baa8"
+    },
+    {
+      "path": "Schemat/PISTORM_X_SMD2000_BETA_REV2_0_SCHEMAT.png",
+      "bytes": 277592,
+      "sha256": "05182efdf40defe5a516b474d7c0d5a621880a5ea61d8eed817706f447d34029"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/.github/workflows/ci.yml",
+      "bytes": 841,
+      "sha256": "ddd2e4f9459b303546d8b66b4261e17960925d879fd05b028af8c94126a63bf5"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/.github/workflows/release.yml",
+      "bytes": 705,
+      "sha256": "e24f5656be8895a53b7b0d49b0fe8c73d6ce30a498ffe451bbe227ec1116f229"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/.gitignore",
+      "bytes": 164,
+      "sha256": "b92086bfc088ac90e7b03adad5180e5b38877810f02c66a953d48fd0a1c36eee"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/.jsbeautifyrc",
+      "bytes": 761,
+      "sha256": "a22ef3cdb56771bccc5040f3572f07c935773f86522e1ab5ed595a96ba52a291"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/DATAFORMAT.md",
+      "bytes": 9567,
+      "sha256": "909b2ef7c0039d2fce6a83030c3511605be39f7be84c4e44c06d93ddc76b2e27"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/.gitattributes",
+      "bytes": 15,
+      "sha256": "d87c4c550a7b299613e9817f619dfb0e7c2772545e3c8bf19ff6b8f20c541e09"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/Run.bat",
+      "bytes": 2368,
+      "sha256": "844980abcb1773e224d38d690dc1a22104c25237d539c22749b31176c8cc62f5"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/__init__.py",
+      "bytes": 1855,
+      "sha256": "6fbfc6485aa9f808d431dcb9cb632dd538f9dd0d07b742fe6bdc6babcf0dc51e"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/compat.py",
+      "bytes": 477,
+      "sha256": "9183498ebffef88e73e5af72991a9a76a78446a1c67b161cad2092fecc0b0444"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/core/config.py",
+      "bytes": 32033,
+      "sha256": "9f448e93b381f18637f8d17e8b3e1852268f641526577e5724afa61ea1d7be00"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/core/fontparser.py",
+      "bytes": 1699,
+      "sha256": "eb5b7716460d23a0182e59bd5d83cf44b85194b30f13b11584c5e29461373a17"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/core/ibom.py",
+      "bytes": 12639,
+      "sha256": "310d6ee69b02157f6800f13153ee359320d0f61946c3712bfc0ee4e8fa772ab0"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/core/lzstring.py",
+      "bytes": 10682,
+      "sha256": "69f86b0899630d489deeda5fba12f9660270cbdc5521fe4a2f7717489ba3fc8c"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/core/newstroke_font.py",
+      "bytes": 293969,
+      "sha256": "df798c0213fccd39e20be84c3e1c71de65eae35951f93a1358a8f7de6c1ef27d"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/core/units.py",
+      "bytes": 4776,
+      "sha256": "a2b9412c7b16c23e0c1f112fe87f8817cd9d5968cff10dc1a01b6be71e2bae43"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/__init__.py",
+      "bytes": 66,
+      "sha256": "0d90dbfc6192fc47f5ee922a46acb19e3d78186ba2b2a8f314a78c7a358bc9de"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/bitmaps/btn-arrow-down.png",
+      "bytes": 386,
+      "sha256": "af7b35c0e480dd5de9a97497a5daacfd7034e3c6c9277ae2bc67487581d7418e"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/bitmaps/btn-arrow-up.png",
+      "bytes": 382,
+      "sha256": "4183d0d598b57d6279fd7722d7192eb74802664d2c7354a70e960ba9242c8784"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/bitmaps/btn-minus.png",
+      "bytes": 137,
+      "sha256": "440ab57dc590cb475d815e92aae5efe6f2947d9bd9dc2043f8dfe492296a34f2"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/bitmaps/btn-plus.png",
+      "bytes": 165,
+      "sha256": "e2c9cfdcff080a37f36f7cb5dfbc88a1b6c2344b03eee3c471f8dba55885da2a"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/bitmaps/btn-question.png",
+      "bytes": 460,
+      "sha256": "867ecfee065bfe623009514c9bc6c9fbded4a34fea49f9fcc48bfb49f4ae2508"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/dialog_base.py",
+      "bytes": 24389,
+      "sha256": "428609af63f45f27864a6fa7aaf680554245286d0027c098efd2e62161d50107"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog/settings_dialog.py",
+      "bytes": 16317,
+      "sha256": "81c5fbbbc07e52e8b492e0b9016cd5576f0009fff1882a8b254b8fddcf9984b8"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/dialog_test.py",
+      "bytes": 359,
+      "sha256": "1534103c6f06e6694467d97c91062d94fee8d4c01f483e49452394ed1ddb5c2a"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/__init__.py",
+      "bytes": 1354,
+      "sha256": "cdde2db35713b7a44432c4ac1f648aadee5b1d727d47d272da06426386cc8278"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/common.py",
+      "bytes": 8248,
+      "sha256": "40926c51b3ed407c92614d38bd8f764b481855e4fe4cbfb6d32b6d1900c864a5"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/easyeda.py",
+      "bytes": 16945,
+      "sha256": "475f42ce7c3855fcb1d06c55ea128c604f8040c48e8b35f27c2d3d535a249ac6"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/fusion_eagle.py",
+      "bytes": 36354,
+      "sha256": "69ddec85f41eb9044e1ef05a9a70f309456297868c84e08ad2e4577cd406cbf5"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/genericjson.py",
+      "bytes": 5827,
+      "sha256": "56ffe844445efafb662fb5cdeb7fd952ccb482fd1ae7ba1839d249cef321acea"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/kicad.py",
+      "bytes": 37765,
+      "sha256": "5cf955c4665f02629f81184bc681a0641205fd8e0074e4dfa829bac66e29e95e"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/kicad_extra/__init__.py",
+      "bytes": 1720,
+      "sha256": "05efb0b20db87e433cfcf7f058ca57cd5c92f0ea0d1bf85f9fbc24de79eba94f"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/kicad_extra/netlistparser.py",
+      "bytes": 2058,
+      "sha256": "f7d5044038b7feb34bcc37cecad74e908a807ae42a8b3a2fe017532863e237a3"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/kicad_extra/parser_base.py",
+      "bytes": 692,
+      "sha256": "af12df0b6f0ea9d07278091fa6060f7489d619bc3ed80101116f9250ff7895a0"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/kicad_extra/sexpressions.py",
+      "bytes": 949,
+      "sha256": "b0be749cb2bc310eeef0420ce25c63247a026e459ce2f13dbcccd0bacf7fd0a3"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/kicad_extra/xmlparser.py",
+      "bytes": 1634,
+      "sha256": "15bc43d230dd5521ec2424e609138caa337f5daf2a6449f27a6b19dfeb7bab73"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/schema/genericjsonpcbdata_v1.schema",
+      "bytes": 20966,
+      "sha256": "47cb195b58ca1f12d259393a8ad26ce23a7e73d31aca012d3048b3fe61e2a11a"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/ecad/svgpath.py",
+      "bytes": 20709,
+      "sha256": "3e02605ff3d4e9cc15616e8337cb3590c2b3f5c4b4c9df5ba3aee59d3b1dcf09"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/errors.py",
+      "bytes": 230,
+      "sha256": "a373b0a87129de290ca4f7c37317e7168865fdd7f5ff2d8726b56d4f626fab42"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/generate_interactive_bom.py",
+      "bytes": 3564,
+      "sha256": "08933106f0f9c459f2f67d03e4f96beddc02ed560e0f95b45cba2b115abfea21"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/i18n/language_en.bat",
+      "bytes": 613,
+      "sha256": "a23ebd80aae16cf2a1a9eaa4a64031affb80f52ad7bfb38d53321c782b4d1027"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/i18n/language_zh.bat",
+      "bytes": 761,
+      "sha256": "119a849b7ba28114586ed7b6bda5aada9c2ee5bcd21c686e82a1b7a151a727e2"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/icon.png",
+      "bytes": 820,
+      "sha256": "07b2395380fe52ea3e6f4354d715011ad74fdd1135f6d3bea37edd3409a3408c"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/version.py",
+      "bytes": 794,
+      "sha256": "7bca5d4606ca1ed4eef86b10c0f27844b278b8e1c0314704a03c5b2a207b47b7"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/ibom.css",
+      "bytes": 19986,
+      "sha256": "fde125eec88c19e092623c07ce8ad6a0780f2a21046e886677c0ff049b8c784c"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/ibom.html",
+      "bytes": 14503,
+      "sha256": "0edd02e22fe0e6da26e1d14958379fcadedc66b6c5b91905f8bf0460747ba7e8"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/ibom.js",
+      "bytes": 39856,
+      "sha256": "bca82ea8f03806a052d3dfbe4e4077a0e107b9befe56e00b143fb1ad67ff4e89"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/lz-string.js",
+      "bytes": 2330,
+      "sha256": "4c97278bcc84678543593c2a8c9db77d0ae7ec30984a37727788e251afc03d92"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/pep.js",
+      "bytes": 18284,
+      "sha256": "1231c078c274ce41eab3fe1bed0dd74d6227a1c7da662cd9511b16fcfb6746bd"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/render.js",
+      "bytes": 32436,
+      "sha256": "155f66b3c2133c75af43821dec252b451446ab8d71faabf5a49899f3ca8b753d"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/split.js",
+      "bytes": 4774,
+      "sha256": "8e0559a40b2bf90177d1307609bc871478fe8fe0516a7fdc7164eb4135e419e0"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/table-util.js",
+      "bytes": 11690,
+      "sha256": "09edc27cf29c01a17ba87544cbaa372e04e6478a612dbfcf65fab19b83376d27"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/user-file-examples/user.css",
+      "bytes": 48,
+      "sha256": "9b6df7876a4098bc851bb9ae50edc5b3c2698fb46659ca6b86b1ff6a17ac2367"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/user-file-examples/user.js",
+      "bytes": 160,
+      "sha256": "361396c41548be48dd835072017f2367e78eaa5ade2a3cf2b3d420209fc78143"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/user-file-examples/userfooter.html",
+      "bytes": 95,
+      "sha256": "df6ad31304d72199689aedc287476df80413d42d2829f2da88226193231a0f72"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/user-file-examples/userheader.html",
+      "bytes": 129,
+      "sha256": "f2bb2fce22a46ddce426b2d768effe87228d80ff03c0b618d12ab14ed254a3fd"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/InteractiveHtmlBom/web/util.js",
+      "bytes": 19951,
+      "sha256": "425af0c522d1ecf96eb6673a18b812611974a3c4e102b26d4faae5f77e0a2c36"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/LICENSE",
+      "bytes": 1062,
+      "sha256": "e959bda26bfa9254a43968cb96298f94aa672d3a30726d42914a4cd3bc83dd86"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/README.md",
+      "bytes": 2139,
+      "sha256": "dff1c7cf06d4e9caab04032e1bca648eae2eade5e17ee96131e80d305e31b49f"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/__init__.py",
+      "bytes": 39,
+      "sha256": "827ebb3d24a8dcb94087bf9b1696a17622a4e1fa20ed536089bc6b3cce4cb591"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/baseline-settings-20px.svg",
+      "bytes": 786,
+      "sha256": "6a6c802fcad2ca2853743a3b663cc0f3e7fa50dd742d4319aba497861ced8bfb"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/bom-grouped-32px.svg",
+      "bytes": 411,
+      "sha256": "c4e59a01d81b64634b6583bcffdce8d36ba7a3b7c54a8ac1e9206718c40c87eb"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/bom-left-right-32px.svg",
+      "bytes": 760,
+      "sha256": "8b71b22e3f5474604d3d6cfa06a0356b80354d76def98ba5363a9f839dd115a9"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/bom-netlist-32px.svg",
+      "bytes": 396,
+      "sha256": "b2197cbeedafd201bce316ebe0a8d23b26422754caed3219768fdaec468c6091"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/bom-only-32px.svg",
+      "bytes": 467,
+      "sha256": "ba8cc04c026b4006ff87358c4cf6cd7f406fc4ed2ceaa3b77330d0c3a5cf5633"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/bom-top-bot-32px.svg",
+      "bytes": 722,
+      "sha256": "077016220926823d84a08b13f630d03021c212bb93d6cbb46323b5c5ca8e185f"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/bom-ungrouped-32px.svg",
+      "bytes": 375,
+      "sha256": "2f4b73305a0af913069c1fedac8c716f76ee26ae3070f6c92b9f5bbb98d064dd"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/btn-arrow-down.svg",
+      "bytes": 2245,
+      "sha256": "68911a5c8f8723dade137669421d7b2dec1fe1e8bac51e13cccd680f094c6683"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/btn-arrow-up.svg",
+      "bytes": 2234,
+      "sha256": "6ee6b8389f8474ec3222adef6e85f9dc820c8833c449821aa32d18c647a1c317"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/btn-minus.svg",
+      "bytes": 2099,
+      "sha256": "b8ef86a0cf9b9745a1127688bc4445abb45651003f639831ae87d3be1403dc78"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/btn-plus.svg",
+      "bytes": 2328,
+      "sha256": "82fde6a95f1c35fdbe2d8b8479a9d07100072be77b4c7401862f5cfc18827723"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/btn-question.svg",
+      "bytes": 3499,
+      "sha256": "2c1e0855fceeea45c31ffa84a742dd0d4a3321e7beaa9c164f16d00bb1cd2c35"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/copy-48px.svg",
+      "bytes": 318,
+      "sha256": "6aa294edf22decc4a1dfca43c5c59d88cb7b5d435c3fa1e92dd19c14b2bc724e"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/io-36px.svg",
+      "bytes": 284,
+      "sha256": "3f21d8f1d3e8d8b6f4fc95cd62975aad2dc8aaa81082672feffa332834370764"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/plugin.svg",
+      "bytes": 8080,
+      "sha256": "a3e31910d59c30b6f2a2a0f97948fae2a3302141e641608b10f3b61bdb298dab"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/plugin_icon_big.png",
+      "bytes": 9510,
+      "sha256": "5b778247bbcc244a479ac75f1b89c80dc92a4898064f542d699484db295edc25"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/icons/stats-36px.svg",
+      "bytes": 169,
+      "sha256": "0e15c9b2fb70e04e24a1c64dbf902bb0faa3318b36f2e2f20d8722e0cc35e4ea"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/make_release.py",
+      "bytes": 5903,
+      "sha256": "682f3461ce64e1eb6601d8db446f7fff19896759b6c07efdb0ca852abf4b3a2a"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/pyproject.toml",
+      "bytes": 2104,
+      "sha256": "8e83b8193d1e8903823c35c1e0737548897d66754fbc9a39f855648ad8b11c22"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/settings_dialog.fbp",
+      "bytes": 230451,
+      "sha256": "da67b6c18699b5595b7081cce66315e276cc736f87b45b773bdf3ba17059274c"
+    },
+    {
+      "path": "Skrypty/InteractiveHtmlBom/tests/test_module.py",
+      "bytes": 64,
+      "sha256": "0bde9294af91e9b12514c77407bb37ef7e729f3c0ddd8bebcedfb26ab59b1ab1"
+    },
+    {
+      "path": "Skrypty/build_bom.mjs",
+      "bytes": 7050,
+      "sha256": "0bafe2d9fd51d745cb8bb5488f300b81fe012f8bc8aa697ed65b71f7e4f13145"
+    },
+    {
+      "path": "Skrypty/export_release.py",
+      "bytes": 14051,
+      "sha256": "6d074ace705b137596052e7aa05be38543be0d4e06584a5d7dc11e3215e5f9dc"
+    },
+    {
+      "path": "Skrypty/package_release.py",
+      "bytes": 4198,
+      "sha256": "fbb8bbce6a6012c8902d78dbc6ba1ced555376b3e476d8f2cb6794f6894dbeb2"
+    },
+    {
+      "path": "Skrypty/write_release_docs.py",
+      "bytes": 11306,
+      "sha256": "deb21ce13f784e7a62c17b3b89db7024ef0f9811dbd793b80efb851013e44a86"
+    },
+    {
+      "path": "Weryfikacja/ACTUAL_COPPER_POWER_GROUND_AUDIT.json",
+      "bytes": 64348,
+      "sha256": "4a60dfc76f478e65175d3d6bb35323b324597d2ccce52e77b97b1cfb90305199"
+    },
+    {
+      "path": "Weryfikacja/ASSEMBLY_ORIENTATION.json",
+      "bytes": 5778,
+      "sha256": "76d26e85008da50be949965f5cbc5032c41b284e8d7f2a1bb7424ce59f1b99ce"
+    },
+    {
+      "path": "Weryfikacja/BLANK_EXTENSION_COPPER_FINAL.json",
+      "bytes": 2661,
+      "sha256": "61fe0e174ae847d7e797191d6a8ce1e5be0a307227f061742d759356d68930df"
+    },
+    {
+      "path": "Weryfikacja/CORE_EQUIVALENCE_AUDIT.json",
+      "bytes": 1040,
+      "sha256": "4de273b09db0bc8b2a924bd8a37968fe0abb5672da659929ae5b2d9daef681b9"
+    },
+    {
+      "path": "Weryfikacja/CPU_CONTACT_COPPER_AUDIT.json",
+      "bytes": 604,
+      "sha256": "3012072eccbbf6d36c2ec74c52797bc8c34b49b8772cfe3dac65c6379b09945a"
+    },
+    {
+      "path": "Weryfikacja/CPU_MAPPING.csv",
+      "bytes": 2061,
+      "sha256": "8ec2b24c761b570514e7a4a9e7210a98f11352807cb207c1df079398b82e0836"
+    },
+    {
+      "path": "Weryfikacja/CPU_MAPPING.json",
+      "bytes": 10613,
+      "sha256": "f5ad570a51e4daf5900bbc15adef4602a8ea09b8b167ed49a4d0fb99beee137e"
+    },
+    {
+      "path": "Weryfikacja/DRILL_EXPORT.log",
+      "bytes": 631,
+      "sha256": "bd2b8476e9c46f38241781713e002be738f1e12f59ebac5c1559f40969337a35"
+    },
+    {
+      "path": "Weryfikacja/ELECTRICAL_FINAL_SUMMARY.json",
+      "bytes": 9392,
+      "sha256": "d1d0155ac309049f40ba27aea6830ffab8b338f62586d00e56e337399500bd32"
+    },
+    {
+      "path": "Weryfikacja/FINAL_CAM_ASSEMBLY_AUDIT.json",
+      "bytes": 3976,
+      "sha256": "a1150187c9a7186545f3579721b5c15ab5205ba4625ac3e07f61f257901a46b5"
+    },
+    {
+      "path": "Weryfikacja/FINAL_DRC.json",
+      "bytes": 288,
+      "sha256": "4c82487f8b5966ec8e2f6fd3a1b123e217a209bdd5c5730951d3c45432962c3e"
+    },
+    {
+      "path": "Weryfikacja/FINAL_DRC.log",
+      "bytes": 216,
+      "sha256": "ff62a6f7718fcfc8ed853fbe8cd1eb67f370c3c7623ebc9ee88d358631cd11f0"
+    },
+    {
+      "path": "Weryfikacja/FINAL_ERC.json",
+      "bytes": 372,
+      "sha256": "6402941952185b30c67965fafaae4e4d045ea2031be44867a664df5b5f49fa8c"
+    },
+    {
+      "path": "Weryfikacja/FINAL_ERC.log",
+      "bytes": 655,
+      "sha256": "63963d6526a466f8171765447bc9dc8d53773bffd6861eb03dea577e4d50bb6f"
+    },
+    {
+      "path": "Weryfikacja/FINAL_NETLIST.xml",
+      "bytes": 84366,
+      "sha256": "2f95bd9ec33541f9e5db65dde24e980a6b2b0e2df2400998c94714ec465a49e1"
+    },
+    {
+      "path": "Weryfikacja/FIRMWARE_SOURCE_COMPATIBILITY.json",
+      "bytes": 14477,
+      "sha256": "017708ab8003c4f7bea00c4540ee4f2655704423249d9bbffa06a2947d8573e6"
+    },
+    {
+      "path": "Weryfikacja/FOOTPRINT_MODEL_SYNC.json",
+      "bytes": 718,
+      "sha256": "7f64bb4296f52c2f627b91e66963d8b77855c3bf023aeb60a57df92b26886e55"
+    },
+    {
+      "path": "Weryfikacja/FOOTPRINT_SYNC.json",
+      "bytes": 7067,
+      "sha256": "801090e510080d3298e4d406770dcf951d9d7215207fa45c9932f406a2232a67"
+    },
+    {
+      "path": "Weryfikacja/FOUR_MOUNTS_COPPER_FINAL.json",
+      "bytes": 7501,
+      "sha256": "850ddb92f4ac28e901532c4e85f29f45f1ce084e1abc6aa95ad1fa1522c40043"
+    },
+    {
+      "path": "Weryfikacja/GEOMETRY_FINAL.json",
+      "bytes": 78980,
+      "sha256": "46f3df0d9f577eb4df6b32c2aeca70a00a4938f543616f8e5e7daeb61b7a4e42"
+    },
+    {
+      "path": "Weryfikacja/GERBER_EXPORT.log",
+      "bytes": 1708,
+      "sha256": "1bdfa5931d5dca827a4c2e256f4b0ce5e644ab9538545de5d1795b3f0d0a4c24"
+    },
+    {
+      "path": "Weryfikacja/IBOM_EXPORT.log",
+      "bytes": 1161,
+      "sha256": "9871517f158002e0becc23d0086908f9cc2af31d85fe73dbaaed67466b740805"
+    },
+    {
+      "path": "Weryfikacja/IBOM_TOOL_SOURCE.json",
+      "bytes": 214,
+      "sha256": "0702047ed242ac39322f8f368da2ad5216f4808a3270fe4c3b70a84b6f60f076"
+    },
+    {
+      "path": "Weryfikacja/MODEL_PATH_PORTABILITY.json",
+      "bytes": 4694,
+      "sha256": "1cab80cc99dff45eece0fe43d75e14a7a850815601891eb9e5b752247979869a"
+    },
+    {
+      "path": "Weryfikacja/NATIVE_ALL_POSITIONS.csv",
+      "bytes": 1430,
+      "sha256": "a386bf9c6ba0b195485f37f5abad27d74e8204a13799b80f2825cb842349e9fb"
+    },
+    {
+      "path": "Weryfikacja/NETLIST_EXPORT.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "Weryfikacja/POSITIONS_EXPORT.log",
+      "bytes": 155,
+      "sha256": "e81453683cd0f4ae6fc2961d2a9e2fc6ed46470774aa4c30391d09f00849ef2d"
+    },
+    {
+      "path": "Weryfikacja/POWER_FEED_GEOMETRY.json",
+      "bytes": 2497,
+      "sha256": "fa308c4212c052fd9c08d8e67dceea4255f1fa387b09c276e8b52c87cc2f8267"
+    },
+    {
+      "path": "Weryfikacja/ROUTED_ELECTRICAL_AUDIT.json",
+      "bytes": 295597,
+      "sha256": "cb8fbb3456f1661f0feac7931ee096ea7ab465e15b6d2728092061cc612cf545"
+    },
+    {
+      "path": "Weryfikacja/SCHEMATIC_ERC.json",
+      "bytes": 372,
+      "sha256": "6402941952185b30c67965fafaae4e4d045ea2031be44867a664df5b5f49fa8c"
+    },
+    {
+      "path": "Weryfikacja/SCHEMATIC_NETLIST.xml",
+      "bytes": 84366,
+      "sha256": "2f95bd9ec33541f9e5db65dde24e980a6b2b0e2df2400998c94714ec465a49e1"
+    },
+    {
+      "path": "Weryfikacja/SCHEMATIC_NETMAP_CHECK.json",
+      "bytes": 69,
+      "sha256": "934ab7ccbbfe182dad965a0f698c49834cf758e3e6fe9c5dcd9957fdc69c8698"
+    },
+    {
+      "path": "Weryfikacja/SILK_MODEL_PATCH.json",
+      "bytes": 4499,
+      "sha256": "716a05d3b41932f131d3dd06c2872c471260f9e67a68e946f36e6b114f15b1a0"
+    },
+    {
+      "path": "Weryfikacja/SOURCE_ARCHIVES.json",
+      "bytes": 530,
+      "sha256": "ec480a9379a62603b54b94a8c87aba5a9de4e134a5be7251246ba045ac58bf23"
+    },
+    {
+      "path": "Weryfikacja/x500_11_vs12_electrical.json",
+      "bytes": 93,
+      "sha256": "95b90ce28d2d624f3e50c9acb71661d1dc798c4d36398ed71a3ed409138a4306"
+    },
+    {
+      "path": "Zrodla_i_licencje/Autor_i_licencja/CC-BY-NC-SA-4.0.txt",
+      "bytes": 20845,
+      "sha256": "cd9832c492786274823efa8d026ba57f45b51fabf37fc67b85069e1ed0c062b7"
+    },
+    {
+      "path": "Zrodla_i_licencje/Autor_i_licencja/README_Beta_autora.md",
+      "bytes": 4682,
+      "sha256": "a33c4785dc695b2c2a1adc05fc5fe2bbd103366f1ddf96dc2e0152924af55fbe"
+    },
+    {
+      "path": "Zrodla_i_licencje/Autor_i_licencja/README_PistormX-68k_autora.md",
+      "bytes": 3580,
+      "sha256": "1203952b901647b9faeab648c43082f6ea6e6603d7a44b1fc99c0df65a2017fc"
+    },
+    {
+      "path": "Zrodla_i_licencje/Autor_i_licencja/README_glowne_autora.md",
+      "bytes": 8508,
+      "sha256": "4016de870ff06f289ee3096da5aeadfd8fb902fbf4008302687691ba030f5841"
+    },
+    {
+      "path": "Zrodla_i_licencje/CPLD_A500_oryginal/pistormx500.ucf",
+      "bytes": 1998,
+      "sha256": "81d717ca3e369d0c758f5631ed4225e9a34deb1bea7c6d807fc79ed5d04ab47c"
+    },
+    {
+      "path": "Zrodla_i_licencje/CPLD_A500_oryginal/pistormx500.v",
+      "bytes": 13329,
+      "sha256": "8717efe1a9fb3bf954c22c3eb62afd837d64dc60b226aede933fe7f55674670a"
+    },
+    {
+      "path": "Zrodla_i_licencje/CPLD_A500_oryginal/ram_autoconfig.v",
+      "bytes": 3641,
+      "sha256": "ad6a1fea56ce4e1036c2a1dab11b447dfc960207a46b196a408f0740c957c2c7"
+    },
+    {
+      "path": "Zrodla_i_licencje/CPLD_A500_oryginal/ram_ranger-maprom.v",
+      "bytes": 2035,
+      "sha256": "4dcba3f147097def6d5fede41d95ed57d32defc3b7e7786241e77c545a288399"
+    },
+    {
+      "path": "iBOM/00_CZYTAJ_iBOM.txt",
+      "bytes": 454,
+      "sha256": "aad5e80e1e2d1ff46fd6b5ea29d963624718430989d53ca4562b2f8a4d75280d"
+    },
+    {
+      "path": "iBOM/LICENSE_InteractiveHtmlBom.txt",
+      "bytes": 1062,
+      "sha256": "e959bda26bfa9254a43968cb96298f94aa672d3a30726d42914a4cd3bc83dd86"
+    },
+    {
+      "path": "iBOM/PISTORM_X_SMD2000_BETA_REV2_0_iBOM.html",
+      "bytes": 1202682,
+      "sha256": "776de11ca576346839ebae0e7d86e52f938937ac39dc2a71889459bb1b20bbbe"
+    },
+    {
+      "path": "iBOM/iBOM_EXTRA.xml",
+      "bytes": 89484,
+      "sha256": "d5ed52d3540d4ff4fa2dfe05d0129fdaa0940fef134e48d3df34437589815456"
+    }
+  ]
+}

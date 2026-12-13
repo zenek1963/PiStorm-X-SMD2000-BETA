@@ -1,0 +1,413 @@
+{
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "native_drc_violations": 0,
+  "native_unconnected_items": 0,
+  "native_schematic_parity_differences": 0,
+  "native_erc_violations": 0,
+  "drc_exclusions": 0,
+  "netmap_differences": 0,
+  "preserved_core_pin_count": 221,
+  "critical_power_paths_verified": 18,
+  "isolated_nc_contacts": 14,
+  "ground_connected_components": 1,
+  "ground_gpio_pins_with_return_after_removing_all_tracks_below_0_4mm": [
+    "6",
+    "9",
+    "14",
+    "25",
+    "30",
+    "34",
+    "39"
+  ],
+  "accepted_local_ground_branch": {
+    "gpio_pin": "20",
+    "width_mm": 0.25,
+    "layer": "In2.Cu",
+    "sum_track_length_mm": 7.428427124746187,
+    "joins": "J2.20 ground island to J2.14/main ground",
+    "bounds_centerlines_mm": {
+      "x": [
+        73.5,
+        80.0
+      ],
+      "y": [
+        34.7,
+        36.0
+      ]
+    },
+    "tracks": [
+      {
+        "uuid": "14e1c8cf-5122-49dd-b6a4-8a2382d8522b",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          79.3,
+          35.0
+        ],
+        "end": [
+          79.2,
+          34.9
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "1fa22917-93db-4c36-9013-364c2b0bd339",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          79.4,
+          35.0
+        ],
+        "end": [
+          79.3,
+          35.0
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "4cb50623-f6c1-4f60-ac29-0fab548f0fe4",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          78.7,
+          34.9
+        ],
+        "end": [
+          78.6,
+          34.8
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "610a9682-5743-46ce-b9b0-30fdaae28545",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          74.7,
+          34.7
+        ],
+        "end": [
+          73.5,
+          35.9
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "68b305af-0a12-465c-9275-55e8c5e3a856",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          78.5,
+          34.8
+        ],
+        "end": [
+          78.4,
+          34.7
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "756e1b56-879e-49d7-b701-9f95f1d9728c",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          80.0,
+          35.5
+        ],
+        "end": [
+          79.9,
+          35.5
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "96e3061f-b445-4437-85fb-37273028d41e",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          73.5,
+          35.9
+        ],
+        "end": [
+          73.5,
+          36.0
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "c2a85767-e3cd-4749-a19a-dd7e7b055895",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          79.2,
+          34.9
+        ],
+        "end": [
+          78.7,
+          34.9
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "c3aefc2a-492e-4a09-b315-6ec0e4940b74",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          78.4,
+          34.7
+        ],
+        "end": [
+          74.7,
+          34.7
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "ca7e83e5-b949-402a-a108-d2f9ba561679",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          79.9,
+          35.5
+        ],
+        "end": [
+          79.4,
+          35.0
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      },
+      {
+        "uuid": "f703709d-c849-41c2-9a23-6a688b80ad98",
+        "net": "GND",
+        "type": "PCB_TRACK",
+        "kind": "track",
+        "start": [
+          78.6,
+          34.8
+        ],
+        "end": [
+          78.5,
+          34.8
+        ],
+        "width": 0.25,
+        "layers": [
+          2
+        ]
+      }
+    ],
+    "scope": "Local additional GPIO ground branch; not the only shared return for the Raspberry Pi."
+  },
+  "single_trace_below_0_5mm_is_only_aggregate_ground_return": false,
+  "single_via_is_only_aggregate_ground_return": false,
+  "independent_outer_layer_5V_feeds": [
+    {
+      "from": "J1.5",
+      "to": "J2.2",
+      "track_layer": "B.Cu",
+      "path": {
+        "found": true,
+        "minimum_track_width_mm": 0.5,
+        "via_count": 0,
+        "zone_islands": [],
+        "route_uuids": [
+          "23a9cae4-e946-47e4-9045-4279bb687475",
+          "75dedb96-c35c-43f0-8c96-a67c4c1b28c0",
+          "cafc6704-503e-4ce9-9912-089dae6da91e",
+          "ad708ceb-9cde-48d8-b241-0a4478b069cd",
+          "0c21a457-b552-43db-b49c-e3e5635bf890",
+          "b272c6d6-5724-4298-b68e-5efe2b777f2e"
+        ]
+      }
+    },
+    {
+      "from": "J1.5",
+      "to": "J2.4",
+      "track_layer": "B.Cu",
+      "path": {
+        "found": true,
+        "minimum_track_width_mm": 0.5,
+        "via_count": 0,
+        "zone_islands": [],
+        "route_uuids": [
+          "23a9cae4-e946-47e4-9045-4279bb687475",
+          "75dedb96-c35c-43f0-8c96-a67c4c1b28c0",
+          "cafc6704-503e-4ce9-9912-089dae6da91e",
+          "ad708ceb-9cde-48d8-b241-0a4478b069cd",
+          "7e7de0a4-d8bf-4acb-95c1-e4c25eb1da48",
+          "4c48ef45-76ea-47fe-ba53-7a38d26a4d60"
+        ]
+      }
+    },
+    {
+      "from": "J1.6",
+      "to": "J2.2",
+      "track_layer": "F.Cu",
+      "path": {
+        "found": true,
+        "minimum_track_width_mm": 0.5,
+        "via_count": 0,
+        "zone_islands": [],
+        "route_uuids": [
+          "3f7d6d8e-ff53-47d1-8341-a3aa9f820379",
+          "97730843-fee4-4be3-94d4-41c85dc358a9",
+          "089a4c8b-3c53-4ef2-9676-a9cc220857dd",
+          "b31e60e4-201f-412e-b322-8eb19dcb9ba3",
+          "e5169366-ef04-4304-b87e-dbf58dfc06ed",
+          "b272c6d6-5724-4298-b68e-5efe2b777f2e"
+        ]
+      }
+    },
+    {
+      "from": "J1.6",
+      "to": "J2.4",
+      "track_layer": "F.Cu",
+      "path": {
+        "found": true,
+        "minimum_track_width_mm": 0.5,
+        "via_count": 0,
+        "zone_islands": [],
+        "route_uuids": [
+          "3f7d6d8e-ff53-47d1-8341-a3aa9f820379",
+          "97730843-fee4-4be3-94d4-41c85dc358a9",
+          "089a4c8b-3c53-4ef2-9676-a9cc220857dd",
+          "b31e60e4-201f-412e-b322-8eb19dcb9ba3",
+          "d70a7479-b2e9-43d7-9a04-d758026ffa25",
+          "4c48ef45-76ea-47fe-ba53-7a38d26a4d60"
+        ]
+      }
+    }
+  ],
+  "assembly_defaults": {
+    "solder_closed": [
+      "JP6",
+      "JP8"
+    ],
+    "open": [
+      "JP2",
+      "JP3",
+      "JP4",
+      "JP5",
+      "JP7",
+      "JP9",
+      "JP10"
+    ],
+    "mutually_exclusive": [
+      "JP7",
+      "JP10"
+    ]
+  },
+  "project_rules": {
+    "netclasses": [
+      {
+        "bus_width": 12,
+        "clearance": 0.18,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.18,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Mid",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      }
+    ],
+    "minimum_track_width_mm": 0.127,
+    "copper_edge_clearance_mm": 0.3,
+    "hole_clearance_mm": 0.25,
+    "hole_to_hole_mm": 0.25,
+    "drc_exclusion_count": 0
+  },
+  "status": "CAD electrical and actual copper audit PASS; hardware, thermal and firmware execution are not tested."
+}

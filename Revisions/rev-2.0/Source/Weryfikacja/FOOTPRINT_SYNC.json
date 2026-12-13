@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "pcb_unchanged": true,
+  "footprints": [
+    {
+      "reference": "C6",
+      "local_footprint": "C6_C_0805_2012Metric",
+      "file_sha256": "c37267f5d98df2a05de3a706756b6e6d6c994f7c10d864554200dcd15caf001b"
+    },
+    {
+      "reference": "U4",
+      "local_footprint": "U4_TSOP-I-48_18.4x12mm_P0.5mm",
+      "file_sha256": "db9a2aee60010b9781ac37c515829e39b092b3d116989ea70a794915299f61dd"
+    },
+    {
+      "reference": "H1",
+      "local_footprint": "H1_MountingHole_2.8mm",
+      "file_sha256": "0216706978d8dbfd6037bd2a1a75283b0666601aed2e71be1a7495d68f244c03"
+    },
+    {
+      "reference": "C4",
+      "local_footprint": "C4_C_0805_2012Metric",
+      "file_sha256": "f24ceef7b490359e471ebc45b1b542909ad975ea99009189d14f9bc3a7acf5aa"
+    },
+    {
+      "reference": "H2",
+      "local_footprint": "H2_MountingHole_2.8mm",
+      "file_sha256": "f4dced8dbdf6bc61ed3a0798ecf4735c0c1974305c991cff05f6fd53566313d0"
+    },
+    {
+      "reference": "C9",
+      "local_footprint": "C9_C_0805_2012Metric",
+      "file_sha256": "419e88952d95f47a1fa94e4378f7dd795569851e6ddcc786c495920da0ec7028"
+    },
+    {
+      "reference": "C8",
+      "local_footprint": "C8_C_0805_2012Metric",
+      "file_sha256": "1807f91efb12aa614718594fa88007b1a61afd56c5dbc1d864858abccd35ff21"
+    },
+    {
+      "reference": "C10",
+      "local_footprint": "C10_C_0805_2012Metric",
+      "file_sha256": "1b317699dc106ab497ec09c95fc9b82e25499fca1b22c81774b75a38ca9c64da"
+    },
+    {
+      "reference": "J1",
+      "local_footprint": "J1_CPU_SLOT_86",
+      "file_sha256": "5622f3e250a327f68f4baefbb62ad5e28263b4fc3db799043a513f67c538782d"
+    },
+    {
+      "reference": "JP10",
+      "local_footprint": "JP10_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "f4ebbf009cf48dc6ecf3d5aed59279eee89b667ee751cb581b111f5e77fee191"
+    },
+    {
+      "reference": "H4",
+      "local_footprint": "H4_MountingHole_2.8mm",
+      "file_sha256": "30a9df56204b87b419940a7b932b65796a00dde3bc2a15fa6ef5acfd4fe27e84"
+    },
+    {
+      "reference": "H3",
+      "local_footprint": "H3_MountingHole_2.8mm",
+      "file_sha256": "77da4c4aebdf9fbfc0386de0346780f84ab846e2c300843aabc25117c29a6896"
+    },
+    {
+      "reference": "C3",
+      "local_footprint": "C3_C_0805_2012Metric",
+      "file_sha256": "9c31c35b72b65ae2b4826ddbdd59f889b5a70c6f421f60be90a99d731ae62324"
+    },
+    {
+      "reference": "JP6",
+      "local_footprint": "JP6_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "feb8a2f826353c3283406dfed314ecb3a1e73c58f90a901cce397f1570f48b27"
+    },
+    {
+      "reference": "J2",
+      "local_footprint": "J2_PinSocket_2x20_P2.54mm_Vertical",
+      "file_sha256": "421b8dfec886949e60f23e2b9c7abb23c18dfda0a43aeb9666b276e69ed330b4"
+    },
+    {
+      "reference": "JP7",
+      "local_footprint": "JP7_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "249bc4e3ea24b52268d592079c5f3d4a29d74c65255507b59026e333e0f07f71"
+    },
+    {
+      "reference": "JP8",
+      "local_footprint": "JP8_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "7ea575e96921bb561bca1d64cafec730a94c98005d1c03f07a01ce41aeb8e890"
+    },
+    {
+      "reference": "JP9",
+      "local_footprint": "JP9_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "6f8c7d0050e1ed0ddd6aa0f2f613b3c862e0902781decf502eff29701dd9ecfb"
+    },
+    {
+      "reference": "C7",
+      "local_footprint": "C7_C_0805_2012Metric",
+      "file_sha256": "4b12de9e843bb52ec523b8af8515daa7bac9a2b1bc67749b075dfad28b89835f"
+    },
+    {
+      "reference": "U2",
+      "local_footprint": "U2_SOT-223-3_TabPin2",
+      "file_sha256": "748b0d9d095951ae92cefa57e48568b721fa72ef450f26a630291b29f0ba6918"
+    },
+    {
+      "reference": "JP4",
+      "local_footprint": "JP4_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "d19571a8963dd3593811d687cdb1a3e472920ac0c89a6500824857d033745500"
+    },
+    {
+      "reference": "C5",
+      "local_footprint": "C5_C_0805_2012Metric",
+      "file_sha256": "53c8c2544e6aba9112782929dd8a6e5be814e20fef8bcbd7c456bcfdf24ed5b5"
+    },
+    {
+      "reference": "TP1",
+      "local_footprint": "TP1_TestPoint_Pad_D1.0mm",
+      "file_sha256": "4fda88d4f8f8188b1050c656610957da4554a5e7150e487e60053daab9375145"
+    },
+    {
+      "reference": "J3",
+      "local_footprint": "J3_PinHeader_1x06_P2.54mm_Vertical",
+      "file_sha256": "38f0c5d64ece357971809c9b7e0a8e6b691eebdfc3ea77759a9889127f9df24f"
+    },
+    {
+      "reference": "U1",
+      "local_footprint": "U1_TQFP-100_14x14mm_P0.5mm",
+      "file_sha256": "1b3ef53d7aa7f57e718e8c6a23e454a0272d7a7d45f160ba884c63eedf57ddb3"
+    },
+    {
+      "reference": "JP2",
+      "local_footprint": "JP2_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "43629985506d39af2d58ebf80074b84d00d3d9f1b5016d21ce4f1d1f889e4a32"
+    },
+    {
+      "reference": "JP5",
+      "local_footprint": "JP5_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "05f0744997c74ee2dfeb3b9511437e84701f1612374ff8a66f91946f73d078da"
+    },
+    {
+      "reference": "TP4",
+      "local_footprint": "TP4_TestPoint_Pad_D1.0mm",
+      "file_sha256": "002bc9415aa604b739a17fa007c8826fc28c93e718247e466545db5297086a90"
+    },
+    {
+      "reference": "TP3",
+      "local_footprint": "TP3_TestPoint_Pad_D1.0mm",
+      "file_sha256": "30453d8909e23d1799344cb40b87583c8b0d567118ccbbfb6bdc98c7e0119ac5"
+    },
+    {
+      "reference": "C1",
+      "local_footprint": "C1_C_0805_2012Metric",
+      "file_sha256": "1af59652a8f60217778e794ed5f0789665f473159f9080cbfb476a957cd17619"
+    },
+    {
+      "reference": "R1",
+      "local_footprint": "R1_R_0805_2012Metric",
+      "file_sha256": "fec5f958a6cc97ff2e48a2cba6f7936dbaf50f1612232d7cda92c6fb1567616f"
+    },
+    {
+      "reference": "J5",
+      "local_footprint": "J5_PinHeader_1x02_P2.54mm_Vertical",
+      "file_sha256": "1539555df0817b912781c89d30ef96f97c500c8d65d88614b171721ac336e788"
+    },
+    {
+      "reference": "TP2",
+      "local_footprint": "TP2_TestPoint_Pad_D1.0mm",
+      "file_sha256": "fae9e1fad365b70fdecb28ad59020c02c13801b5dce2865d06cae446ab8b04da"
+    },
+    {
+      "reference": "JP3",
+      "local_footprint": "JP3_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "file_sha256": "82a07acf2396b3dcc01ecfaac038477cdea858f98db2e4b0c55ce06f6e7d5716"
+    },
+    {
+      "reference": "C2",
+      "local_footprint": "C2_CP_EIA-3216-18_Kemet-A",
+      "file_sha256": "8e222abf89aecc9c181a0242ce1e5b8f0ac507b6b0f14afb50734abfc5fd8572"
+    },
+    {
+      "reference": "R2",
+      "local_footprint": "R2_R_0805_2012Metric",
+      "file_sha256": "7296af6cb59fe74599e67f0d744ce1a4c7451f4a4fb442075235a60c7c8fe160"
+    }
+  ],
+  "normalization": "Duplicate each live footprint; flip to F.Cu, orientation0,position0, clear nets; save using native KiCad plugin. Modelpaths andlocal graphicaldefinitions retained.",
+  "last_incremental_sync_references": [
+    "J2",
+    "J5"
+  ]
+}

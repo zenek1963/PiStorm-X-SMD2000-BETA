@@ -1,0 +1,45 @@
+{
+  "reference_core": "X500 REV1.2 (same 96 electrical groups as REV1.1)",
+  "preserved_refs": [
+    "U1",
+    "U2",
+    "U4",
+    "R1",
+    "R2",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "J2",
+    "J3"
+  ],
+  "preserved_core_refs": 17,
+  "tested_pin_count": 221,
+  "smt_refs": 15,
+  "smt_pin_count": 175,
+  "gpio_pin_count": 40,
+  "prog_pin_count": 6,
+  "normalization": {
+    "/_BG_CORE": "/_BG",
+    "/_BR_CORE": "/_BR"
+  },
+  "physical_equivalence_condition": "JP6 and JP8 solder closed, JP7 and JP10 open. These added series isolation bridges reconnect BG/BR exactly as original BETA.",
+  "differences": [],
+  "gpio_1_17": {
+    "1": "unconnected-(J2-3V3-Pad1)",
+    "17": "unconnected-(J2-3V3-Pad17)"
+  },
+  "retained_original_bgack_jumper": {
+    "baseline": "JP2",
+    "new": "JP7",
+    "pad1": "/OPT_PIN",
+    "pad2": "/_BGACK"
+  },
+  "optional_function_mode": "JP10 maps CPU SLOT17 /OVR to OPT_PIN; must not be closed with JP7. BOSS JP9 unchanged slot20\u2192GND."
+}

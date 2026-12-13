@@ -1,0 +1,34 @@
+PISTORM X SMD2000 BETA - REV. 2.0
+Źródła wsadu: Zrodla_i_licencje/CPLD_A500_oryginal/
+
+Nie wykonano nowej kompilacji JED ani programu próbnego dla tej płytki.
+Cztery pliki źródłowe X500 BETA zachowano bajtowo, co potwierdza raport
+Weryfikacja/FIRMWARE_SOURCE_COMPATIBILITY.json.
+
+ROZBIEŻNOŚĆ UCF ZACHOWANA ZE ŹRÓDŁA
+Oryginalny pistormx500.ucf przypisuje M68K_A<13> do P12 oraz M68K_A<14>
+do P13. Schemat/PCB X500 BETA i nowy rdzeń SMD2000 mają U1.12=A14
+oraz U1.13=A13. To dwie zamienione deklaracje z 80 aktywnych LOC.
+Przed kompilacją należy uzgodnić UCF z rzeczywistą mapą PCB. Oryginału
+nie poprawiano po cichu i nie traktuje się go jako gotowego nowego wsadu.
+
+OVR / BGACK
+P76 jest w UCF przypisany OVR_n; alternatywna deklaracja M68K_BGACK_n
+jest zakomentowana. HDL realizuje OVR jako 0/Z, a aktywna konfiguracja
+RAM_AUTOCONFIG ustawia ram_ovr_range=0, czyli OVR pozostaje nieaktywne.
+JP7 BGACK i JP10 OVR są domyślnie otwarte. Włączenie jednej funkcji
+wymaga zgodności ustawienia z przygotowanym wsadem; nigdy nie zwierać obu.
+
+RAM: POJEMNOŚĆ UKŁADU A WIELKOŚĆ OBSZARU
+W pistormx500.v aktywne jest `define RAM_AUTOCONFIG 1.
+ram_autoconfig.v zwraca kod 4'b0110 w rejestrze wielkości ('h01), opisany
+w źródle jako 2 MB; dekoder porównuje AH[23:21] z base_address[23:21],
+czyli wybiera obszar 2 MiB. Fizyczna CY62177ESL-55ZXI ma 32 Mbit / 4 MiB.
+Zastosowanie większej kości nie zmienia automatycznie rozmiaru widocznego
+przez system. Ewentualna obsługa 4 MiB wymaga oddzielnej zmiany i weryfikacji
+HDL, a nie tylko zmiany napisu w BOM. W tej rewizji jej nie wykonywano.
+
+WERYFIKACJA
+Potwierdzono przypisania schematu i źródłowe deklaracje. Nie wykonano
+syntezy, analizy czasowej, programowania CPLD ani testu na fizycznej płytce.
+Wsady ALFA nie są zamienne z BETA ze zmienionym pinoutem i pamięcią SRAM.

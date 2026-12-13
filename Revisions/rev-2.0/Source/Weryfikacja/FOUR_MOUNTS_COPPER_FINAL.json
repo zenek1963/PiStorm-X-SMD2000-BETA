@@ -1,0 +1,234 @@
+{
+  "status": "PASS",
+  "mount_copper_exclusions_pass": true,
+  "pcb": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/PISTORM_X_SMD2000_BETA.kicad_pcb",
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "reserved_radius_mm": 3.0,
+  "polygon_approximation": "Native ERROR_OUTSIDE; maximum approximation error 0.001 mm for pads/tracks/vias; conservative lower-bound distances.",
+  "filled_zone_holes_preserved": true,
+  "copper_layers_checked": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "layers_with_zone_fills": [
+    "F.Cu",
+    "B.Cu",
+    "In1.Cu"
+  ],
+  "all_filled_copper_checked": true,
+  "unfilled_zone_layers": [],
+  "checked_counts": {
+    "pad_layer_shapes": 476,
+    "track_layer_shapes": 2552,
+    "via_layer_shapes": 1220,
+    "filled_zone_layer_polygons": 4
+  },
+  "minimum_by_mount_and_copper_kind": {
+    "H1": {
+      "pad": {
+        "kind": "pad",
+        "item": "J2.1",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 4.04188,
+        "clearance_outside_R3_mm": 1.04188
+      },
+      "track": {
+        "kind": "track",
+        "item": "12211cf0-3eb6-45a2-9ddb-5333ceddf453",
+        "layer": "In2.Cu",
+        "distance_from_mount_center_mm": 3.2372,
+        "clearance_outside_R3_mm": 0.2372
+      },
+      "via": {
+        "kind": "via",
+        "item": "7a6f2daa-7736-439a-9c0a-f4e18d6ac65b",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 3.145284,
+        "clearance_outside_R3_mm": 0.145284
+      },
+      "filled_zone": {
+        "kind": "filled_zone",
+        "item": "BETA_GND_SURFACE_F.Cu",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 3.008358,
+        "clearance_outside_R3_mm": 0.008358
+      }
+    },
+    "H2": {
+      "pad": {
+        "kind": "pad",
+        "item": "J2.39",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 4.182759,
+        "clearance_outside_R3_mm": 1.182759
+      },
+      "track": {
+        "kind": "track",
+        "item": "531ac724-9867-45be-b13f-16154e4c75c4",
+        "layer": "In2.Cu",
+        "distance_from_mount_center_mm": 3.007815,
+        "clearance_outside_R3_mm": 0.007815
+      },
+      "via": {
+        "kind": "via",
+        "item": "92375728-d68b-42eb-8712-5a1faa732615",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 3.202733,
+        "clearance_outside_R3_mm": 0.202733
+      },
+      "filled_zone": {
+        "kind": "filled_zone",
+        "item": "BETA_GND_REFERENCE",
+        "layer": "In1.Cu",
+        "distance_from_mount_center_mm": 3.008358,
+        "clearance_outside_R3_mm": 0.008358
+      }
+    },
+    "H3": {
+      "pad": {
+        "kind": "pad",
+        "item": "U1.25",
+        "layer": "B.Cu",
+        "distance_from_mount_center_mm": 21.022216,
+        "clearance_outside_R3_mm": 18.022216
+      },
+      "track": {
+        "kind": "track",
+        "item": "81b7d43a-4d1c-4fcc-9e81-4d723dbc29b6",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 18.988354,
+        "clearance_outside_R3_mm": 15.988354
+      },
+      "via": {
+        "kind": "via",
+        "item": "e4c51499-24a2-4de8-b379-087f8a771a8a",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 18.778432,
+        "clearance_outside_R3_mm": 15.778432
+      },
+      "filled_zone": {
+        "kind": "filled_zone",
+        "item": "BETA_GND_SURFACE_F.Cu",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 14.745,
+        "clearance_outside_R3_mm": 11.745
+      }
+    },
+    "H4": {
+      "pad": {
+        "kind": "pad",
+        "item": "JP10.2",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 20.824581,
+        "clearance_outside_R3_mm": 17.824581
+      },
+      "track": {
+        "kind": "track",
+        "item": "57140944-284d-4499-9b68-4ce06a67afb4",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 21.47428,
+        "clearance_outside_R3_mm": 18.47428
+      },
+      "via": {
+        "kind": "via",
+        "item": "7157d054-22bd-46b0-8157-4418c045fefb",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 24.611138,
+        "clearance_outside_R3_mm": 21.611138
+      },
+      "filled_zone": {
+        "kind": "filled_zone",
+        "item": "BETA_GND_SURFACE_F.Cu",
+        "layer": "F.Cu",
+        "distance_from_mount_center_mm": 14.745,
+        "clearance_outside_R3_mm": 11.745
+      }
+    }
+  },
+  "violations": [],
+  "rule_areas": [
+    {
+      "mount": "H1",
+      "name": "H1_R3_COPPER_EXCLUSION",
+      "pads_forbidden": true,
+      "tracks_forbidden": true,
+      "vias_forbidden": true,
+      "copper_pours_forbidden": true,
+      "all_four_copper_layers": true,
+      "outer_vertex_min_radius_mm": 2.99997,
+      "outer_vertex_max_radius_mm": 3.00003021092555,
+      "outer_edge_min_radius_mm": 2.998363887226773,
+      "mechanical_NPTH_exception_holes": [
+        {
+          "minimum_radius_mm": 1.4092150286383638,
+          "maximum_radius_mm": 1.41003
+        }
+      ],
+      "nominal_R3_envelope_verified": true,
+      "mechanical_exception_holes_verified": true
+    },
+    {
+      "mount": "H2",
+      "name": "H2_R3_COPPER_EXCLUSION",
+      "pads_forbidden": true,
+      "tracks_forbidden": true,
+      "vias_forbidden": true,
+      "copper_pours_forbidden": true,
+      "all_four_copper_layers": true,
+      "outer_vertex_min_radius_mm": 2.99997,
+      "outer_vertex_max_radius_mm": 3.00003021092555,
+      "outer_edge_min_radius_mm": 2.998363887226773,
+      "mechanical_NPTH_exception_holes": [
+        {
+          "minimum_radius_mm": 1.4092150286383638,
+          "maximum_radius_mm": 1.41003
+        }
+      ],
+      "nominal_R3_envelope_verified": true,
+      "mechanical_exception_holes_verified": true
+    },
+    {
+      "mount": "H3",
+      "name": "R06_PI4B_BLANK_SUPPORT_ALL_CU",
+      "pads_forbidden": true,
+      "tracks_forbidden": true,
+      "vias_forbidden": true,
+      "copper_pours_forbidden": true,
+      "all_four_copper_layers": true,
+      "coverage_method": "Full blank-extension keepout contains entire R3 disk, except the explicit R1.41 mechanical NPTH hole; no duplicate circular rule area required.",
+      "uncovered_R3_area_mm2": 0.0,
+      "mechanical_NPTH_exception_holes": [
+        {
+          "minimum_radius_mm": 1.4092155364562495,
+          "maximum_radius_mm": 1.41003
+        }
+      ],
+      "nominal_R3_envelope_verified": true,
+      "mechanical_exception_holes_verified": true
+    },
+    {
+      "mount": "H4",
+      "name": "R06_PI4B_BLANK_SUPPORT_ALL_CU",
+      "pads_forbidden": true,
+      "tracks_forbidden": true,
+      "vias_forbidden": true,
+      "copper_pours_forbidden": true,
+      "all_four_copper_layers": true,
+      "coverage_method": "Full blank-extension keepout contains entire R3 disk, except the explicit R1.41 mechanical NPTH hole; no duplicate circular rule area required.",
+      "uncovered_R3_area_mm2": 0.0,
+      "mechanical_NPTH_exception_holes": [
+        {
+          "minimum_radius_mm": 1.4092155364562495,
+          "maximum_radius_mm": 1.41003
+        }
+      ],
+      "nominal_R3_envelope_verified": true,
+      "mechanical_exception_holes_verified": true
+    }
+  ],
+  "rule_area_issues": [],
+  "PCB_unchanged": true,
+  "scope": "Full R3 against actual copper on every enabled copper layer. Mount NPTH pads only are omitted. An optional R1.41 rule-area hole exempts the mechanical pad; it does not exempt copper from this full-R3 audit."
+}

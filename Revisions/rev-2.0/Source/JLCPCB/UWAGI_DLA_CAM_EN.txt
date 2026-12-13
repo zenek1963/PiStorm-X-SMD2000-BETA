@@ -1,0 +1,14 @@
+PISTORM X SMD2000 BETA REV. 2.0 — CPU CARD EDGE
+4-layer FR-4, finished thickness 1.6 mm. Use the supplied Edge.Cuts.
+Separate plated and non-plated Excellon files are provided.
+J1 has 43 contacts per side, 86 contacts total. Please preserve all contact
+positions, widths, numbering and the approved board outline.
+Contact copper ends 0.840029 mm before the insertion edge. Please review
+the proposed bevel angle AND actual depth against this setback before
+fabrication. Do not apply a default 30-degree chamfer that would cut into
+the contacts. A 45-degree option requires CAM and connector-fit review.
+Gold contact surfaces must remain exposed and free of soldermask/silkscreen.
+The extension supporting the upper two Pi 4B mounting points is intentionally
+copper-free. It is not a missing internal plane. Four Ø2.8 mm mounting holes
+are NPTH. Through vias only. No controlled-impedance requirement is specified.
+Please confirm gold-finger finish and bevel with the customer before release.

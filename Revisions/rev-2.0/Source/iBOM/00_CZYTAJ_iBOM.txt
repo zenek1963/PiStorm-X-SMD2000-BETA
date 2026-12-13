@@ -1,0 +1,6 @@
+Otwórz PISTORM_X_SMD2000_BETA_REV2_0_iBOM.html w lokalnej przeglądarce.
+Plik jest samodzielny. Pokazuje finalną PCB, obie strony, pady 1, ścieżki,
+nazwy sieci i uwagi montażowe. Można wyszukiwać oznaczenia i zaznaczać obsadę.
+JP6/JP8: zalutować dla BETA. JP7/JP10: zamknąć najwyżej jedną zgodnie
+z przygotowanym wsadem. Cztery sygnały FC/BERR kończą się na AUX.
+Użyto InteractiveHtmlBom v2.12.0. Oryginalna licencja jest dołączona.

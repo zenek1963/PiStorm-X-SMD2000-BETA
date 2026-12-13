@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "PiStormXSMD2000_Beta_Local")(type "KiCad")(uri "${KIPRJMOD}/libraries/PiStormXSMD2000_Beta_Local.kicad_sym")(options "")(descr "Portable SMD2000 BETA symbols"))
+)

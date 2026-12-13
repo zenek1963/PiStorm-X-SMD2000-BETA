@@ -1,0 +1,49 @@
+PISTORM X SMD2000 BETA — REV. 2.0 — PAKIET PCB / PCBA
+
+DO IMPORTU PCB
+PCB/PISTORM_X_SMD2000_BETA_REV2_0_GERBER.zip zawiera 11 Gerberów X2,
+plik zadania i osobne wiercenia PTH/NPTH. Nie wgrywać całego MASTER.
+
+PARAMETRY
+FR-4, 4 warstwy, 1,6 mm; obrys 114,30033 × 65,830782 mm.
+Kolejność: F.Cu / In1.Cu / In2.Cu / B.Cu.
+Nominalna miedź: zewnętrzna 1 oz, wewnętrzna 0,5 oz. Stackup wykonawcy
+o grubości 1,6 mm. Bez specyfikacji impedancji kontrolowanej.
+Złącze krawędziowe wymaga złoconych styków. W dotychczasowym wariancie
+przyjęto ENIG; częste przekładanie karty może uzasadniać twarde złoto.
+Kolor maski i opisówki według wyboru użytkownika; podgląd pokazuje czarną
+maskę i jasną opisówkę. Zewnętrzny obrys frezowany, bez V-score.
+
+FAZOWANIE — OGRANICZENIE ZATWIERDZONEJ MECHANIKI
+Zachowano styki i krawędź złącza R06. Najmniejsza odległość końca złotego
+pola do wsuwanej krawędzi wynosi 0,840029 mm. Pole stykowe nie może zostać
+uszkodzone przez fazowanie. Poproś CAM o dobór kąta i głębokości do tej
+geometrii oraz gniazda. Nie zatwierdzać domyślnej fazy 30° bez weryfikacji.
+45° jest kandydatem do oceny CAM i rzeczywistego gniazda.
+UWAGI_DLA_CAM_EN.txt zawiera gotową notatkę techniczną.
+
+MONTAŻ
+Do wyceny montażu dwustronnego ze złączem krawędziowym wybierz Standard
+PCBA. Poniższe pliki nie zawierają usługi programowania CPLD.
+PCBA/BOM_JLCPCB_SMT.csv i CPL_JLCPCB_SMT.csv obejmują 15 SMT:
+8 od Top i 7 od Bottom. Współrzędne w mm pochodzą z natywnego
+eksportu KiCad, z jednym początkiem dla obu stron. Kąty zachowują
+konwencję eksportu KiCad. Po wybraniu konkretnego MPN sprawdź orientację
+w systemie montażowym, zwłaszcza U1, U2, U4 i spolaryzowanej C2.
+Kody LCSC pozostawiono puste do doboru dokładnych części. Stary wpis
+CY62167ELL nie został skopiowany do nowego BOM dla CY62177ESL-55ZXI.
+Złącza THT i mostki lutownicze opisano w MONTAZ_RECZNY_I_ZWORKI.csv.
+JP6 i JP8 zamknąć ręcznie dla konfiguracji BETA; pozostałe są otwarte.
+JP7 i JP10 nigdy nie zamykać jednocześnie.
+SZABLON/ zawiera pastę obu stron i obrys.
+
+SPRAWDZENIE
+Końcowy DRC/ERC i zgodność schematu: bez naruszeń. 357 otworów CAM
+zgodnych z PCB. Raporty dotyczą skrótu PCB: e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9
+Nie przeprowadzono importu do konta JLCPCB, akceptacji CAM ani zamówienia.
+Nie wykonano testów fizycznej płytki lub wsadu.
+
+ŹRÓDŁA WYMAGAŃ PRODUCENTA (odczyt 01.12.2026)
+https://jlcpcb.com/capabilities/pcb-capabilities/
+https://jlcpcb.com/help/article/jlcpcb-gold-fingers
+https://jlcpcb.com/capabilities/pcb-assembly-capabilities

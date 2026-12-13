@@ -1,0 +1,64 @@
+PISTORM X SMD2000 BETA - REV. 2.0
+Baza: elektronika X500 BETA REV.1.1 / REV.1.2
+
+CO ZOSTAŁO PRZENIESIONE
+Rdzeń obejmuje 15 elementów SMT: U1 CPLD, U2 AMS1117-3.3, U4 SRAM,
+R1/R2 i C1-C10. Schemat zachowuje wszystkie ich 175 pinów oraz 40 pinów
+GPIO i 6 pinów JTAG (łącznie 221 przypisań). Po uwzględnieniu celowych
+szeregowych zworek BG/BR audyt wykazuje 0 różnic wobec X500 REV.1.2.
+REV.1.1 i REV.1.2 mają identyczne 96 grup elektrycznych połączeń.
+Rozmieszczenie rdzenia pochodzi z REV.1.1, a bieżące jawne NC i biblioteki
+z REV.1.2. Złącze DIP64 zastępuje mapa kontaktów CPU SLOT86 z SMD2000 R06.
+
+U2: AMS1117-3.3, SOT-223; 1=GND, 2 i tab=+3.3V, 3=+5V.
+C2: 22 uF / 10 V, tantal, EIA3216-18; pin1 dodatni.
+U4: CY62177ESL-55ZXI, TSOP-I-48. Układ ma fizycznie 32 Mbit / 4 MiB;
+archiwalne źródło CPLD jest ustawione na obszar 2 MiB Autoconfig.
+Zachowano +5 V na U4.37 i BYTE#/U4.47; GND na U4.27 i U4.46.
+GPIO1 oraz GPIO17 są niezależnymi NC. Nie łączyć lokalnego +3.3 V z Pi.
+J5: pin1=GND, pin2=+5V; połączenie bezpośrednio równoległe do +5 V slotu.
+Raspberry Pi jest zasilane przez GPIO2/4 z +5 V, nie przez AMS1117.
+
+SIEDEM ZWOREK: ZNACZENIE W NOWEJ BAZIE BETA
+Numerację JP2-JP8 zachowano z wcześniejszego SMD2000. Inne przypisania
+CPLD w BETA wymagały zmiany drugiego końca części zworek. Nie przenoszono
+starych numerów pinów CPLD: w BETA są one już liniami danych SRAM/CPU.
+
+Zworka  Sygnał  DIP64  SLOT86  Drugi koniec                  Montaż BETA
+JP2     FC0       28      31  TP1 / FC0_AUX                  OTWARTA
+JP3     FC1       27      33  TP2 / FC1_AUX                  OTWARTA
+JP4     FC2       26      35  TP3 / FC2_AUX                  OTWARTA
+JP5     BERR      22      46  TP4 / BERR_AUX                 OTWARTA
+JP6     BG        11      64  U1.77 + R2.1 / BG_CORE         ZALUTOWANA
+JP7     BGACK     12      62  U1.76 / OPT_PIN                OTWARTA
+JP8     BR        13      60  U1.74 / BR_CORE                ZALUTOWANA
+
+W plikach PCB wszystkie powyższe footprinty są normalnie otwartymi
+zworkami lutowanymi. Dla podstawowej konfiguracji BETA należy podczas
+montażu zalutować JP6 i JP8. Przy otwartych JP6/JP8 linie BG/BR są odłączone,
+więc nie jest to połączenie elektrycznie równoważne bazowej X500 BETA.
+JP7 zastępuje zworkę JP2 z samego X500 i pozostaje domyślnie otwarta.
+
+FC0, FC1, FC2 i BERR nie są obsługiwane w źródłowym rdzeniu BETA. Po
+zalutowaniu odpowiedniej zworki sygnał trafia tylko na opisany punkt AUX,
+nie do CPLD. W BETA nie ma czterech wolnych pinów do ich niezależnego
+podłączenia. Punkty AUX służą do pomiarów i przyszłych, świadomych zmian.
+Zalutowanie JP2-JP5 samo w sobie nie dodaje obsługi tych sygnałów.
+
+DODATKOWE ZWORKI
+JP9 BOSS: SLOT20 do GND, domyślnie OTWARTA, tak jak w ALFA SMD2000.
+JP10 OVR: SLOT17 do OPT_PIN/U1.76, domyślnie OTWARTA. Zastępuje możliwość
+zewnętrznego doprowadzenia OVR przez J4 w bazowej płytce X500.
+JP7 i JP10 są wzajemnie wykluczające: wolno zamknąć najwyżej jedną.
+Jednoczesne zwarcie połączyłoby ze sobą BGACK oraz OVR magistrali.
+Funkcję U1.76 trzeba wybrać zgodnie z przygotowanym wsadem.
+
+E pozostaje bezpośrednio połączone: U1.50 do SLOT50. JP9 nie rozłącza E.
+Ta płytka zachowuje przeznaczenie wcześniejszego SMD2000. Samo zwarcie BOSS
+nie jest potwierdzeniem możliwości pracy równocześnie z drugim 68000.
+
+NIEZMIENIONE KONTAKTY SLOTU
+SLOT12 pozostaje NC na karcie, jak w zatwierdzonej wersji R06.
+Niewykorzystane kontakty -5 V, +12 V, 28M, COPCFG, INT2/INT6 i pozostałe
+sygnały pomocnicze pozostają NC. SLOT17 zyskał tylko opcjonalne JP10.
+Pełna mapa DIP64 -> SLOT86 jest w Weryfikacja/CPU_MAPPING.csv.

@@ -1,0 +1,624 @@
+{
+  "source_files": [
+    {
+      "file": "pistormx500.ucf",
+      "source_sha256": "81d717ca3e369d0c758f5631ed4225e9a34deb1bea7c6d807fc79ed5d04ab47c",
+      "archived_sha256": "81d717ca3e369d0c758f5631ed4225e9a34deb1bea7c6d807fc79ed5d04ab47c",
+      "identical": true
+    },
+    {
+      "file": "pistormx500.v",
+      "source_sha256": "8717efe1a9fb3bf954c22c3eb62afd837d64dc60b226aede933fe7f55674670a",
+      "archived_sha256": "8717efe1a9fb3bf954c22c3eb62afd837d64dc60b226aede933fe7f55674670a",
+      "identical": true
+    },
+    {
+      "file": "ram_autoconfig.v",
+      "source_sha256": "ad6a1fea56ce4e1036c2a1dab11b447dfc960207a46b196a408f0740c957c2c7",
+      "archived_sha256": "ad6a1fea56ce4e1036c2a1dab11b447dfc960207a46b196a408f0740c957c2c7",
+      "identical": true
+    },
+    {
+      "file": "ram_ranger-maprom.v",
+      "source_sha256": "4dcba3f147097def6d5fede41d95ed57d32defc3b7e7786241e77c545a288399",
+      "archived_sha256": "4dcba3f147097def6d5fede41d95ed57d32defc3b7e7786241e77c545a288399",
+      "identical": true
+    }
+  ],
+  "all_archive_bytes_preserved": true,
+  "new_jed_compiled": false,
+  "ucf_active_assignments": 80,
+  "assignments_matching_new_core_including_series_BG_BR": 78,
+  "mismatches": [
+    {
+      "firmware_signal": "M68K_A<14>",
+      "cpld_pin": 13,
+      "expected_net": "/A14",
+      "actual_net": "/A13",
+      "match": false
+    },
+    {
+      "firmware_signal": "M68K_A<13>",
+      "cpld_pin": 12,
+      "expected_net": "/A13",
+      "actual_net": "/A14",
+      "match": false
+    }
+  ],
+  "ucf_checks": [
+    {
+      "firmware_signal": "PI_TXN_IN_PROGRESS",
+      "cpld_pin": 56,
+      "expected_net": "/PI_TXN_IN_PROCESS",
+      "actual_net": "/PI_TXN_IN_PROCESS",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_IPL_ZERO",
+      "cpld_pin": 63,
+      "expected_net": "/PI_IPL_0",
+      "actual_net": "/PI_IPL_0",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_A<1>",
+      "cpld_pin": 29,
+      "expected_net": "/PI_A1",
+      "actual_net": "/PI_A1",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_A<0>",
+      "cpld_pin": 28,
+      "expected_net": "/PI_A0",
+      "actual_net": "/PI_A0",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_RESET_n",
+      "cpld_pin": 60,
+      "expected_net": "/PI_RESET",
+      "actual_net": "/PI_RESET",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_RD",
+      "cpld_pin": 64,
+      "expected_net": "/PI_RD",
+      "actual_net": "/PI_RD",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_WR",
+      "cpld_pin": 59,
+      "expected_net": "/PI_WR",
+      "actual_net": "/PI_WR",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<15>",
+      "cpld_pin": 40,
+      "expected_net": "/SD15",
+      "actual_net": "/SD15",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<14>",
+      "cpld_pin": 41,
+      "expected_net": "/SD14",
+      "actual_net": "/SD14",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<13>",
+      "cpld_pin": 73,
+      "expected_net": "/SD13",
+      "actual_net": "/SD13",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<12>",
+      "cpld_pin": 72,
+      "expected_net": "/SD12",
+      "actual_net": "/SD12",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<11>",
+      "cpld_pin": 70,
+      "expected_net": "/SD11",
+      "actual_net": "/SD11",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<10>",
+      "cpld_pin": 36,
+      "expected_net": "/SD10",
+      "actual_net": "/SD10",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<9>",
+      "cpld_pin": 37,
+      "expected_net": "/SD9",
+      "actual_net": "/SD9",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<8>",
+      "cpld_pin": 71,
+      "expected_net": "/SD8",
+      "actual_net": "/SD8",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<7>",
+      "cpld_pin": 34,
+      "expected_net": "/SD7",
+      "actual_net": "/SD7",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<6>",
+      "cpld_pin": 30,
+      "expected_net": "/SD6",
+      "actual_net": "/SD6",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<5>",
+      "cpld_pin": 68,
+      "expected_net": "/SD5",
+      "actual_net": "/SD5",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<4>",
+      "cpld_pin": 67,
+      "expected_net": "/SD4",
+      "actual_net": "/SD4",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<3>",
+      "cpld_pin": 53,
+      "expected_net": "/SD3",
+      "actual_net": "/SD3",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<2>",
+      "cpld_pin": 42,
+      "expected_net": "/SD2",
+      "actual_net": "/SD2",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<1>",
+      "cpld_pin": 52,
+      "expected_net": "/SD1",
+      "actual_net": "/SD1",
+      "match": true
+    },
+    {
+      "firmware_signal": "PI_D<0>",
+      "cpld_pin": 55,
+      "expected_net": "/SD0",
+      "actual_net": "/SD0",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<23>",
+      "cpld_pin": 6,
+      "expected_net": "/A23",
+      "actual_net": "/A23",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<22>",
+      "cpld_pin": 7,
+      "expected_net": "/A22",
+      "actual_net": "/A22",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<21>",
+      "cpld_pin": 8,
+      "expected_net": "/A21",
+      "actual_net": "/A21",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<20>",
+      "cpld_pin": 15,
+      "expected_net": "/A20",
+      "actual_net": "/A20",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<19>",
+      "cpld_pin": 20,
+      "expected_net": "/A19",
+      "actual_net": "/A19",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<18>",
+      "cpld_pin": 25,
+      "expected_net": "/A18",
+      "actual_net": "/A18",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<17>",
+      "cpld_pin": 9,
+      "expected_net": "/A17",
+      "actual_net": "/A17",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<16>",
+      "cpld_pin": 10,
+      "expected_net": "/A16",
+      "actual_net": "/A16",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<15>",
+      "cpld_pin": 11,
+      "expected_net": "/A15",
+      "actual_net": "/A15",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<14>",
+      "cpld_pin": 13,
+      "expected_net": "/A14",
+      "actual_net": "/A13",
+      "match": false
+    },
+    {
+      "firmware_signal": "M68K_A<13>",
+      "cpld_pin": 12,
+      "expected_net": "/A13",
+      "actual_net": "/A14",
+      "match": false
+    },
+    {
+      "firmware_signal": "M68K_A<12>",
+      "cpld_pin": 14,
+      "expected_net": "/A12",
+      "actual_net": "/A12",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<11>",
+      "cpld_pin": 16,
+      "expected_net": "/A11",
+      "actual_net": "/A11",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<10>",
+      "cpld_pin": 17,
+      "expected_net": "/A10",
+      "actual_net": "/A10",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<9>",
+      "cpld_pin": 18,
+      "expected_net": "/A9",
+      "actual_net": "/A9",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<8>",
+      "cpld_pin": 19,
+      "expected_net": "/A8",
+      "actual_net": "/A8",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<7>",
+      "cpld_pin": 22,
+      "expected_net": "/A7",
+      "actual_net": "/A7",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<6>",
+      "cpld_pin": 23,
+      "expected_net": "/A6",
+      "actual_net": "/A6",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<5>",
+      "cpld_pin": 24,
+      "expected_net": "/A5",
+      "actual_net": "/A5",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<4>",
+      "cpld_pin": 65,
+      "expected_net": "/A4",
+      "actual_net": "/A4",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<3>",
+      "cpld_pin": 66,
+      "expected_net": "/A3",
+      "actual_net": "/A3",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<2>",
+      "cpld_pin": 46,
+      "expected_net": "/A2",
+      "actual_net": "/A2",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_A<1>",
+      "cpld_pin": 49,
+      "expected_net": "/A1",
+      "actual_net": "/A1",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<15>",
+      "cpld_pin": 4,
+      "expected_net": "/D15",
+      "actual_net": "/D15",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<14>",
+      "cpld_pin": 3,
+      "expected_net": "/D14",
+      "actual_net": "/D14",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<13>",
+      "cpld_pin": 1,
+      "expected_net": "/D13",
+      "actual_net": "/D13",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<12>",
+      "cpld_pin": 2,
+      "expected_net": "/D12",
+      "actual_net": "/D12",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<11>",
+      "cpld_pin": 99,
+      "expected_net": "/D11",
+      "actual_net": "/D11",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<10>",
+      "cpld_pin": 97,
+      "expected_net": "/D10",
+      "actual_net": "/D10",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<9>",
+      "cpld_pin": 96,
+      "expected_net": "/D9",
+      "actual_net": "/D9",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<8>",
+      "cpld_pin": 95,
+      "expected_net": "/D8",
+      "actual_net": "/D8",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<7>",
+      "cpld_pin": 94,
+      "expected_net": "/D7",
+      "actual_net": "/D7",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<6>",
+      "cpld_pin": 93,
+      "expected_net": "/D6",
+      "actual_net": "/D6",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<5>",
+      "cpld_pin": 92,
+      "expected_net": "/D5",
+      "actual_net": "/D5",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<4>",
+      "cpld_pin": 91,
+      "expected_net": "/D4",
+      "actual_net": "/D4",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<3>",
+      "cpld_pin": 90,
+      "expected_net": "/D3",
+      "actual_net": "/D3",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<2>",
+      "cpld_pin": 89,
+      "expected_net": "/D2",
+      "actual_net": "/D2",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<1>",
+      "cpld_pin": 86,
+      "expected_net": "/D1",
+      "actual_net": "/D1",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_D<0>",
+      "cpld_pin": 85,
+      "expected_net": "/D0",
+      "actual_net": "/D0",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_CLK",
+      "cpld_pin": 27,
+      "expected_net": "/CLK7",
+      "actual_net": "/CLK7",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_AS_n",
+      "cpld_pin": 82,
+      "expected_net": "/_AS",
+      "actual_net": "/_AS",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_UDS_n",
+      "cpld_pin": 81,
+      "expected_net": "/_UDS",
+      "actual_net": "/_UDS",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_LDS_n",
+      "cpld_pin": 80,
+      "expected_net": "/_LDS",
+      "actual_net": "/_LDS",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_RW",
+      "cpld_pin": 79,
+      "expected_net": "/RW",
+      "actual_net": "/RW",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_DTACK_n",
+      "cpld_pin": 78,
+      "expected_net": "/_DTACK",
+      "actual_net": "/_DTACK",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_VPA_n",
+      "cpld_pin": 43,
+      "expected_net": "/_VPA",
+      "actual_net": "/_VPA",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_E",
+      "cpld_pin": 50,
+      "expected_net": "/E",
+      "actual_net": "/E",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_VMA_n",
+      "cpld_pin": 54,
+      "expected_net": "/_VMA",
+      "actual_net": "/_VMA",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_IPL_n<2>",
+      "cpld_pin": 39,
+      "expected_net": "/_IPL2",
+      "actual_net": "/_IPL2",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_IPL_n<1>",
+      "cpld_pin": 35,
+      "expected_net": "/_IPL1",
+      "actual_net": "/_IPL1",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_IPL_n<0>",
+      "cpld_pin": 33,
+      "expected_net": "/_IPL0",
+      "actual_net": "/_IPL0",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_RESET_n",
+      "cpld_pin": 58,
+      "expected_net": "/_RST",
+      "actual_net": "/_RST",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_HALT_n",
+      "cpld_pin": 61,
+      "expected_net": "/_HALT",
+      "actual_net": "/_HALT",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_BR_n",
+      "cpld_pin": 74,
+      "expected_net": "/_BR",
+      "actual_net": "/_BR_CORE",
+      "match": true
+    },
+    {
+      "firmware_signal": "M68K_BG_n",
+      "cpld_pin": 77,
+      "expected_net": "/_BG",
+      "actual_net": "/_BG_CORE",
+      "match": true
+    },
+    {
+      "firmware_signal": "OVR_n",
+      "cpld_pin": 76,
+      "expected_net": "/OPT_PIN",
+      "actual_net": "/OPT_PIN",
+      "match": true
+    },
+    {
+      "firmware_signal": "RAMCE",
+      "cpld_pin": 87,
+      "expected_net": "/RAMCE",
+      "actual_net": "/RAMCE",
+      "match": true
+    }
+  ],
+  "active_memory_define": "RAM_AUTOCONFIG",
+  "ram_autoconfig_advertises_bytes": 2097152,
+  "memory_size_evidence": "ram_autoconfig.v autoconfig_f('h01)=4'b0110, ram2_range compares AH[23:21], base_address[23:21]",
+  "native_u4_part": "CY62177ESL-55ZXI",
+  "sram_physical_capacity_bits": 33554432,
+  "exposed_capacity_not_equal_physical_capacity": true,
+  "ovr": {
+    "ucf_pin": 76,
+    "hdl": "assign OVR_n = (ram_ovr_range) ? 1'b0 : 1'bz;",
+    "RAM_AUTOCONFIG": "assign ram_ovr_range=1'b0;",
+    "bgack_alternative_ucf": "//NET M68K_BGACK_n LOC=P76;",
+    "board_selection": "JP7 BGACK or JP10 OVR, never both; both open by default"
+  },
+  "note": "Audit of supplied source text and circuit; no compilation, timing analysis, or hardware execution."
+}

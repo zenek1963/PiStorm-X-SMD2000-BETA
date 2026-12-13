@@ -1,0 +1,14 @@
+[
+  {
+    "archive": "PistormX_SMD2000_R06_4P.zip",
+    "sha256": "09978d1c2830123631be09505cbdefa4083ca0a75a32990fb0cba496e739692b",
+    "entries": 200,
+    "destination": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/source_release/SMD2000_R06"
+  },
+  {
+    "archive": "PISTORM_X_500_REV1_2_ALFA_MASTER.zip",
+    "sha256": "7089f1fcf073aa8801c102274fbb5ae620f58907ba35ff760d70ba0041588a7e",
+    "entries": 152,
+    "destination": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/source_release/X500_REV1_2"
+  }
+]

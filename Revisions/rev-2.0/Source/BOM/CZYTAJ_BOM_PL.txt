@@ -1,0 +1,11 @@
+PISTORM X SMD2000 BETA REV. 2.0
+XLSX: arkusz Części z obsadą jednej PCB oraz arkusz Zworki z ustawieniami.
+CSV: pełna lista fizycznych footprintów; ilość 0 przy funkcjach PCB nie
+oznacza brakującej miedzi. Styki CPU, zworki, testpady i otwory są w laminacie.
+15 SMT oraz gniazdo GPIO to podstawowa obsada. JTAG i EXT5V są opcjonalne.
+Do Pi 4B potrzeba czterech jednakowych dystansów M2.5 i dopasowanych śrub.
+U2: AMS1117-3.3, 1 szt./PCB; można wykorzystać własny zapas.
+U4 w tym wydaniu: CY62177ESL-55ZXI, zgodnie z natywnym projektem.
+Stary wpis CY62167ELL z BOM X500 był rozbieżny z PCB i schematem.
+Dostępność części oraz wysokość gniazda i dystansów należy dobrać przed
+montażem. Nie składano zamówienia u dostawcy.

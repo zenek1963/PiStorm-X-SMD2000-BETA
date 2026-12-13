@@ -1,0 +1,113 @@
+PISTORM X SMD2000 BETA REV.2.0
+Końcowy audyt elektryczny PCB — 01.12.2026
+
+Plik: KiCad/PISTORM_X_SMD2000_BETA.kicad_pcb
+SHA-256: e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9
+KiCad: 9.0.2
+
+1. Wynik weryfikacji
+
+Końcowy natywny DRC: 0 naruszeń, 0 niepołączonych sieci i 0 różnic
+schemat–PCB. Końcowy ERC: 0 naruszeń. Lista wyłączeń DRC jest pusta.
+Niezależne porównanie pól lutowniczych, nazw sieci, referencji, identyfikatorów
+footprintów i ścieżek do symboli wykazało 0 różnic względem manifestu [1,3].
+
+Sprawdzenie miedzi obejmowało dwa sposoby: natywną łączność KiCad oraz
+przecięcia rzeczywistych kształtów pól, ścieżek, przelotek i wypełnień.
+W drugim sposobie każda wyspa wypełnienia była osobnym obiektem,
+z zachowaniem jej otworów; wspólna nazwa sieci nie tworzyła połączenia [2].
+
+2. Zgodność rdzenia X500 BETA
+
+Zachowano 221 połączeń pinów: 175 pinów 15 elementów SMT, 40 pinów GPIO
+i 6 pinów JTAG. Źródłowe X500 REV.1.1 i REV.1.2 mają ten sam układ
+96 grup elektrycznych. Warunkiem równoważności nowej PCB z rdzeniem BETA
+jest zalutowanie JP6 (BG) i JP8 (BR), przy otwartych JP7 i JP10 [4].
+
+U2 to AMS1117-3.3: pin 3 = +5 V, pin 1 = GND, pin 2 i radiator = lokalne
++3,3 V. Dodatni pad C2 jest połączony z VOUT, ujemny z GND.
+GPIO 1 i 17 nie są podłączone do lokalnego +3,3 V i nie są połączone ze sobą
+na tej PCB. U4 = CY62177ESL-55ZXI: VCC37 i BYTE47 są na +5 V,
+VSS27/VSS46 na GND; C10 odsprzęga szynę +5 V pamięci. Połączenia te
+odpowiadają zachowanemu rdzeniowi X500 [1,4].
+
+3. Rzeczywiste drogi zasilania
+
+Potwierdzono wszystkie 18 kontrolowanych dróg zasilania samymi polami,
+ścieżkami i przelotkami. Weryfikacja geometryczna potwierdziła te same
+połączenia niezależnie od natywnej bazy połączeń KiCad [1,2].
+
+- Od kontaktu slotu J1.5 na B.Cu do GPIO2 i GPIO4 istnieją drogi po B.Cu
+  o minimalnej szerokości ścieżek 0,5 mm.
+- Od kontaktu J1.6 na F.Cu do GPIO2 i GPIO4 istnieją osobne drogi po F.Cu
+  o minimalnej szerokości 0,5 mm.
+- J5.2 jest połączony z tym samym +5 V. Jest to wspólna szyna bez układu
+  wyboru lub izolowania źródeł. Prąd Pi nie przechodzi przez AMS1117.
+- Nowa gałąź +5 V do rdzenia ma szerokość 0,4 mm. Zachowany fanout przy
+  VCC37 pamięci ma 0,3 mm; połączenie statycznego BYTE47 ma 0,18 mm.
+- Pomiędzy wyjściem U2 a C2+ istnieje droga o minimalnej szerokości 0,8 mm.
+
+Szerokości są wynikiem pomiaru geometrii CAD. Nie są deklaracją prądu
+znamionowego ani pomiarem wzrostu temperatury [1,2,5].
+
+4. Powrót GND
+
+Wszystkie rzeczywiste obiekty miedzi GND tworzą jedną połączoną sieć.
+Wypełnienia GND na F.Cu, B.Cu i In1.Cu oraz fizyczne przelotki łączą
+GPIO z kontaktami masy slotu [2].
+
+Po pominięciu WSZYSTKICH ścieżek GND węższych niż 0,4 mm nadal istnieje
+powrót od siedmiu pinów GPIO GND: 6, 9, 14, 25, 30, 34 i 39.
+Pojedynczy odcinek GND poniżej 0,5 mm ani pojedyncza przelotka nie jest
+jedynym wspólnym powrotem całej masy Raspberry Pi do slotu.
+
+GPIO20 ma dodatkową lokalną gałąź na In2.Cu, szerokości 0,25 mm.
+Suma długości jej 11 odcinków wynosi 7.428427 mm. Przebiega od obszaru
+pada J2.20, przez okolice (80,0;35,5), (79,4;35,0), (78,4;34,7)
+i (74,7;34,7), do obszaru pada J2.14 przy (73,5;36,0) mm.
+Łączy wcześniej odizolowaną lokalną wyspę; pozostałe piny masy zapewniają
+równoległy powrót przez główną sieć GND. Ta gałąź nie jest wspólnym,
+jedynym połączeniem masy całego Pi. Nie przypisano jej prądu znamionowego.
+
+Dodatkowo dedykowane połączenie GPIO39 na In2.Cu ma szerokość 0,5 mm
+i prowadzi do czterech przelotek GND obsługujących kontakty slotu 1–4.
+Szczegóły geometrii znajdują się w POWER_FEED_GEOMETRY.json [5].
+
+5. Zworki i styki NC
+
+Zalutować JP6 i JP8 dla konfiguracji BETA. Pozostawić otwarte JP2, JP3,
+JP4, JP5, JP7, JP9 i JP10. JP7 (BGACK) i JP10 (OVR) są alternatywnymi
+dojściami do OPT_PIN — nie zamykać ich jednocześnie.
+
+JP2–JP5 doprowadzają FC0, FC1, FC2 i BERR do osobnych punktów testowych.
+Nie dodają nowych wejść do CPLD. JP9 zachowuje opcjonalne BOSS do GND.
+Wszystkie zworki mają oddzielne sieci po obu stronach i nominalną
+przerwę miedzi 0,3 mm przed ręcznym zalutowaniem [1].
+
+Sprawdzono 14 styków NC: 11 w slocie CPU, GPIO1/17 oraz U4.13.
+Żaden nie ma przypisanych ścieżek, przelotek ani stref miedzi; nie wykryto
+dotykającej miedzi innej sieci [1,3].
+
+6. Reguły i zakres wyniku
+
+Zachowano clearance klasy Default 0,18 mm i klasy Power 0,20 mm.
+Do Power należą +5 V i GND; lokalne +3,3 V pozostaje w klasie Default,
+zgodnie z projektem. Minimalna dopuszczona szerokość ścieżki wynosi
+0,127 mm, odstęp otworów 0,25 mm, clearance od krawędzi 0,3 mm.
+Końcowy DRC nie korzysta z wyłączeń [1,3].
+
+Jest to weryfikacja projektu CAD i jego rzeczywistej miedzi. Nie obejmuje
+uruchomienia fizycznego prototypu, pomiarów temperatury, integralności
+sygnałów ani wykonania wsadu w CPLD. Źródła wsadu zachowano oddzielnie;
+ich zgodność pinów A13/A14 i konfigurację pamięci opisuje
+WSAD_BETA_DO_PRZYGOTOWANIA_PL.txt. Nie dostarczono nowego,
+przetestowanego pliku JED [6].
+
+Źródła w paczce:
+[1] Weryfikacja/ROUTED_ELECTRICAL_AUDIT.json
+[2] Weryfikacja/ACTUAL_COPPER_POWER_GROUND_AUDIT.json
+[3] Weryfikacja/FINAL_DRC.json oraz FINAL_ERC.json
+[4] Weryfikacja/CORE_EQUIVALENCE_AUDIT.json oraz x500_11_vs12_electrical.json
+[5] Weryfikacja/POWER_FEED_GEOMETRY.json
+[6] Weryfikacja/FIRMWARE_SOURCE_COMPATIBILITY.json oraz Dokumentacja/
+    WSAD_BETA_DO_PRZYGOTOWANIA_PL.txt

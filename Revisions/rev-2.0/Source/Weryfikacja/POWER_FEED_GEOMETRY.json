@@ -1,0 +1,104 @@
+{
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "parallel_power_bus": {
+    "F.Cu": {
+      "0.5mm_segments": 8,
+      "total_length_mm": 64.939672
+    },
+    "In1.Cu": {
+      "0.5mm_segments": 0,
+      "total_length_mm": 0
+    },
+    "In2.Cu": {
+      "0.5mm_segments": 0,
+      "total_length_mm": 0
+    },
+    "B.Cu": {
+      "0.5mm_segments": 8,
+      "total_length_mm": 64.939672
+    }
+  },
+  "edge5_6_vias": [
+    {
+      "x_mm": 106.7562,
+      "y_mm": 38.1,
+      "diameter_mm": 0.6,
+      "drill_mm": 0.4
+    },
+    {
+      "x_mm": 105.8562,
+      "y_mm": 38.1,
+      "diameter_mm": 0.6,
+      "drill_mm": 0.4
+    },
+    {
+      "x_mm": 107.6562,
+      "y_mm": 38.1,
+      "diameter_mm": 0.6,
+      "drill_mm": 0.4
+    }
+  ],
+  "slot_via_min_hole_edge_gap_mm": 0.5,
+  "statement": "Geometry audit only. Actual regulator heat and Pi load voltage require hardware measurements. The new core +5V branch uses 0.4mm traces, while the Pi feed bypasses AMS1117.",
+  "new_core_supply_branch": {
+    "track_count": 21,
+    "total_trace_length_mm": 33.703806,
+    "trace_widths_mm": [
+      0.4
+    ],
+    "vias": [
+      {
+        "x_mm": 87.6,
+        "y_mm": 10.3,
+        "diameter_mm": 0.6,
+        "drill_mm": 0.4
+      }
+    ],
+    "note": "Final geometry after removal of unused branch ends."
+  },
+  "dedicated_pi_ground_return": {
+    "source": "J2.39 GND",
+    "destination": "J1.1/J1.2/J1.3/J1.4 via parallel GND fanout",
+    "layer": "In2.Cu",
+    "minimum_dedicated_trace_width_mm": 0.5,
+    "main_path_trace_length_mm": 7.677161,
+    "fanout_bus_trace_length_mm": 3.34,
+    "parallel_slot_ground_vias": [
+      {
+        "x_mm": 109.6962,
+        "y_mm": 38.1,
+        "diameter_mm": 0.6,
+        "drill_mm": 0.4
+      },
+      {
+        "x_mm": 111.4362,
+        "y_mm": 38.1,
+        "diameter_mm": 0.6,
+        "drill_mm": 0.4
+      },
+      {
+        "x_mm": 112.2362,
+        "y_mm": 38.1,
+        "diameter_mm": 0.6,
+        "drill_mm": 0.4
+      },
+      {
+        "x_mm": 108.8962,
+        "y_mm": 38.1,
+        "diameter_mm": 0.6,
+        "drill_mm": 0.4
+      }
+    ],
+    "gpio_ground_pad_zone_connections": {
+      "6": "solid",
+      "9": "solid",
+      "14": "solid",
+      "20": "solid",
+      "25": "solid",
+      "30": "solid",
+      "34": "solid",
+      "39": "solid"
+    },
+    "note": "Additional F.Cu/B.Cu/In1.Cu GND fills provide parallel paths; the 0.25mm local branch for GPIO20 is not the sole Pi ground return."
+  }
+}

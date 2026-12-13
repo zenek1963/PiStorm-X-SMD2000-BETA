@@ -1,0 +1,350 @@
+[
+  {
+    "ref": "C1",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Bottom",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 75.5335,
+        "y": 19.4738
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 73.6335,
+        "y": 19.4738
+      }
+    ]
+  },
+  {
+    "ref": "C2",
+    "pcb_angle_deg": -90.0,
+    "native_CPL_angle_deg": -90.0,
+    "side": "Bottom",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 70.7735,
+        "y": 15.8475
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 70.7735,
+        "y": 18.5525
+      }
+    ]
+  },
+  {
+    "ref": "C3",
+    "pcb_angle_deg": 0.0,
+    "native_CPL_angle_deg": 0.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 41.6295,
+        "y": 7.41
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 43.5295,
+        "y": 7.41
+      }
+    ]
+  },
+  {
+    "ref": "C4",
+    "pcb_angle_deg": 0.0,
+    "native_CPL_angle_deg": 0.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 55.79,
+        "y": 7.41
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 57.69,
+        "y": 7.41
+      }
+    ]
+  },
+  {
+    "ref": "C5",
+    "pcb_angle_deg": 90.0,
+    "native_CPL_angle_deg": 90.0,
+    "side": "Bottom",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 68.17,
+        "y": 17.25
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 68.17,
+        "y": 15.35
+      }
+    ]
+  },
+  {
+    "ref": "C6",
+    "pcb_angle_deg": 0.0,
+    "native_CPL_angle_deg": 0.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 53.885,
+        "y": 22.65
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 55.785,
+        "y": 22.65
+      }
+    ]
+  },
+  {
+    "ref": "C7",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 50.705,
+        "y": 22.65
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 48.805,
+        "y": 22.65
+      }
+    ]
+  },
+  {
+    "ref": "C8",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 40.545,
+        "y": 17.57
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 38.645,
+        "y": 17.57
+      }
+    ]
+  },
+  {
+    "ref": "C9",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+3.3V",
+        "x": 39.91,
+        "y": 7.41
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 38.01,
+        "y": 7.41
+      }
+    ]
+  },
+  {
+    "ref": "C10",
+    "pcb_angle_deg": 90.0,
+    "native_CPL_angle_deg": 90.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 7.845,
+        "y": 15.665
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 7.845,
+        "y": 13.765
+      }
+    ]
+  },
+  {
+    "ref": "R1",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Bottom",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 55.7475,
+        "y": 23.285
+      },
+      {
+        "pin": "2",
+        "net": "/E",
+        "x": 53.9225,
+        "y": 23.285
+      }
+    ]
+  },
+  {
+    "ref": "R2",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Bottom",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "/_BG_CORE",
+        "x": 31.6175,
+        "y": 23.285
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 29.7925,
+        "y": 23.285
+      }
+    ]
+  },
+  {
+    "ref": "U1",
+    "pcb_angle_deg": -90.0,
+    "native_CPL_angle_deg": -90.0,
+    "side": "Bottom",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "/D13",
+        "x": 39.31,
+        "y": 7.3675
+      },
+      {
+        "pin": "2",
+        "net": "/D12",
+        "x": 39.81,
+        "y": 7.3675
+      },
+      {
+        "pin": "3",
+        "net": "/D14",
+        "x": 40.31,
+        "y": 7.3675
+      },
+      {
+        "pin": "37",
+        "net": "/SD9",
+        "x": 52.9725,
+        "y": 14.53
+      },
+      {
+        "pin": "47",
+        "net": "/TMS",
+        "x": 52.9725,
+        "y": 19.53
+      }
+    ]
+  },
+  {
+    "ref": "U2",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Bottom",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 76.45,
+        "y": 8.7
+      },
+      {
+        "pin": "2",
+        "net": "+3.3V",
+        "x": 76.45,
+        "y": 11.0
+      },
+      {
+        "pin": "2",
+        "net": "+3.3V",
+        "x": 70.15,
+        "y": 11.0
+      },
+      {
+        "pin": "3",
+        "net": "+5V",
+        "x": 76.45,
+        "y": 13.3
+      }
+    ]
+  },
+  {
+    "ref": "U4",
+    "pcb_angle_deg": 180.0,
+    "native_CPL_angle_deg": 180.0,
+    "side": "Top",
+    "key_pads": [
+      {
+        "pin": "1",
+        "net": "/A3",
+        "x": 30.8675,
+        "y": 20.78
+      },
+      {
+        "pin": "2",
+        "net": "/A4",
+        "x": 30.8675,
+        "y": 20.28
+      },
+      {
+        "pin": "3",
+        "net": "/A5",
+        "x": 30.8675,
+        "y": 19.78
+      },
+      {
+        "pin": "37",
+        "net": "+5V",
+        "x": 11.4925,
+        "y": 15.28
+      },
+      {
+        "pin": "47",
+        "net": "+5V",
+        "x": 11.4925,
+        "y": 20.28
+      }
+    ]
+  }
+]

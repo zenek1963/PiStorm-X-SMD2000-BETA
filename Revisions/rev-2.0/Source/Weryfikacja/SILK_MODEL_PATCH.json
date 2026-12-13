@@ -1,0 +1,228 @@
+{
+  "status": "PASS",
+  "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/PISTORM_X_SMD2000_BETA.kicad_pcb",
+  "destination": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/PISTORM_X_SMD2000_BETA.kicad_pcb",
+  "source_sha256": "19748f14d6a8e2334f5fd62f1c08d19b26d232dfc497d3f51fae30dc6838b6bc",
+  "revised_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "physical_electrical_invariant_1e_4mm": true,
+  "project_rules_unchanged": true,
+  "production_copper_finish": "ENIG",
+  "copper_finish_before": "None",
+  "changes": [
+    "REV.2.0",
+    "Native production copper_finish ENIG; layer thicknesses unchanged",
+    "J3 optional1x06 standardheader model attached; all modelpaths portable",
+    "All component references read horizontally from their own physical side",
+    "No mirrored opposite-side reference labels",
+    "JP7 BGACK / JP10 OVR: SELECT ONE",
+    "JP6 BG / JP8 BR: CLOSE FOR BETA",
+    "Optional AUX testpoints labelled",
+    "JTAG pin labels derive from actual pad nets",
+    "AMS1117 pin1 and tantalum positive end marked",
+    "Fabrication values hidden; BOM values unchanged",
+    "Serialized J2/J5 model filenames corrected to project-local paths; every other PCB byte unchanged."
+  ],
+  "added_labels": [
+    {
+      "text": "OVR",
+      "pos_mm": [
+        103.0,
+        8.0
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "BG",
+      "pos_mm": [
+        90.0,
+        21.5
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "BGACK",
+      "pos_mm": [
+        95.0,
+        8.0
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "BR",
+      "pos_mm": [
+        102.0,
+        21.5
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "BOSS",
+      "pos_mm": [
+        87.0,
+        8.0
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "FC0",
+      "pos_mm": [
+        90.0,
+        13.0
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "BERR",
+      "pos_mm": [
+        105.0,
+        13.0
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "FC2",
+      "pos_mm": [
+        100.0,
+        13.0
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "FC1",
+      "pos_mm": [
+        95.0,
+        13.0
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "BGACK / OVR",
+      "pos_mm": [
+        99.0,
+        1.2999999999999998
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "SELECT ONE",
+      "pos_mm": [
+        99.0,
+        10.0
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "CLOSE FOR BETA",
+      "pos_mm": [
+        96.0,
+        28.1
+      ],
+      "side": "F",
+      "size_mm": 0.8
+    },
+    {
+      "text": "OPTIONAL AUX",
+      "pos_mm": [
+        97.5,
+        5.2
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "JTAG",
+      "pos_mm": [
+        83.41,
+        23.88
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "3V3",
+      "pos_mm": [
+        79.81,
+        8.68
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "GND",
+      "pos_mm": [
+        79.81,
+        11.22
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "TDI",
+      "pos_mm": [
+        79.81,
+        13.76
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "TMS",
+      "pos_mm": [
+        79.81,
+        16.3
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "TCK",
+      "pos_mm": [
+        79.81,
+        18.84
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "TDO",
+      "pos_mm": [
+        79.81,
+        21.38
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "1 GND",
+      "pos_mm": [
+        96.27000000000001,
+        28.3
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    },
+    {
+      "text": "2 +5V",
+      "pos_mm": [
+        96.27000000000001,
+        30.3
+      ],
+      "side": "B",
+      "size_mm": 0.8
+    }
+  ],
+  "previous_revised_sha256": "3425a711cdd71a7c4fc73d3df40c84fa412a59fc3ba057ee5a48edb155512bb2",
+  "model_reference_fix_report": "MODEL_PATH_PORTABILITY.json",
+  "all18_serialized_model_references_project_local": true
+}

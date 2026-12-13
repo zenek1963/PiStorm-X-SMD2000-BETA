@@ -1,0 +1,89 @@
+PISTORM X SMD2000 — REV. 2.0 — X500 BETA + SRAM
+Data wydania: 01.12.2026
+
+NOWY WARIANT ZINTEGROWANEJ PŁYTKI
+Płytka SMD2000 zawiera elektronikę X500 BETA. Rozmieszczenie rdzenia
+przeniesiono z X500 REV. 1.1. REV. 1.1 i REV. 1.2 mają te same połączenia;
+w REV. 1.2 zmieniono przede wszystkim położenie złączy pod adapter ALFA/B.
+Złącze CPU jest bezpośrednio krawędziowym SLOT86, a GPIO pozostaje
+w miejscu zatwierdzonym dla Pi 4B. Nie potrzeba osobnego modułu X500
+ani dodatkowego gniazda DIP64. Poprzedni wariant ALFA R06 jest w Historii.
+
+ELEKTRONIKA
+U1: XC95144XL-TQ100. U2: AMS1117-3.3, SOT-223, jedna sztuka.
+U4: CY62177ESL-55ZXI, TSOP-I-48; fizyczne 32 Mbit / 4 MiB, tryb 16-bit,
+zasilanie +5 V. Archiwalny RAM_AUTOCONFIG udostępnia 2 MiB.
+Nowy wsad nie został jeszcze skompilowany ani sprawdzony sprzętowo.
+Raspberry Pi pobiera +5 V przez GPIO 2/4. AMS1117 zasila lokalne +3,3 V
+CPLD. GPIO 1/17 pozostają niezależnymi NC, zgodnie ze źródłem BETA.
+Obsada SMT: U1/U2/U4, R1/R2 i C1–C10, razem 15 elementów.
+C2: 22 µF / 10 V, tantal, biegun dodatni na padzie 1.
+
+ZWORKI PRZY MONTAŻU BETA
+Zalutować JP6 (BG) i JP8 (BR), aby odtworzyć połączenia X500 BETA.
+JP2, JP3, JP4, JP5, JP7, JP9 i JP10 pozostawić otwarte.
+JP2–JP5 (FC0/FC1/FC2/BERR) prowadzą do opisanych punktów AUX. Nie są
+podłączone do CPLD: odpowiednie piny CPLD zajmuje w BETA magistrala
+SRAM/CPU. Zamknięcie tych zworek nie dodaje obsługi sygnałów we wsadzie.
+JP7 (BGACK) i JP10 (OVR) korzystają z U1.76. Wolno zamknąć najwyżej
+jedną, zgodnie z funkcją przygotowanego wsadu. JP9 (BOSS) jest osobną
+opcją; nie rozłącza linii E.
+Pełna tabela: Dokumentacja/ELEKTRONIKA_I_ZWORKI_PL.txt i arkusz Zworki
+w pliku BOM/PISTORM_X_SMD2000_BETA_REV2_0_BOM.xlsx.
+
+MECHANIKA R06
+Obrys PCB: 114,30033 × 65,830782 mm. Grubość: 1,6 mm.
+Cztery otwory Ø2,8 mm, rozstaw 58 × 49 mm. Puste przedłużenie pod Pi 4B
+pozostaje bez miedzi. Od prawej krawędzi złącza CPU do zewnętrznego czoła
+gniazd Pi 4B: 23,000 mm. Pełna wysokość rzutu zestawu z gniazdami wynosi
+68,330782 mm przy limicie 70 mm.
+Położenie wszystkich 86 kontaktów CPU, 40 pinów GPIO i 4 podpór zachowano.
+GPIO: gniazdo żeńskie 2×20 od F.Cu. Cztery równe dystanse M2.5 należy
+dobrać do wysokości rzeczywiście użytego gniazda GPIO.
+J3 (JTAG) i J5 (EXT5V) są opcjonalne, montowane od B.Cu.
+FRONT wskazuje przód komputera. Kontakt 1 CPU leży na B.Cu, naprzeciw
+kontaktu 2 na F.Cu; numeracja GPIO jest niezależna.
+
+WARSTWY OD STRONY F.CU
+1. F.Cu — sygnały, zasilanie i części od strony GPIO/SRAM.
+2. In1.Cu — główna płaszczyzna GND oraz lokalne ścieżki sygnałowe.
+3. In2.Cu — połączenia sygnałowe oraz lokalne zasilanie +5 V.
+4. B.Cu — sygnały, zasilanie i części od strony CPLD/AMS1117.
+Dokładny stackup znajduje się w projekcie KiCad. Przelotki są przelotowe;
+nie zastosowano ślepych ani zagrzebanych przelotek.
+
+WYNIKI KONTROLI CAD TEGO WYDANIA
+DRC: 0 naruszeń, 0 brakujących połączeń, 0 różnic schemat–PCB.
+ERC: 0 błędów i ostrzeżeń. Eksport: 11 Gerberów i osobne PTH/NPTH.
+Wszystkie 357 otwory CAM zgadzają się z końcowym PCB po zaokrągleniu
+do siatki eksportu 0,001 mm. SMT: Top 8, Bottom 7.
+To kontrola CAD. Nie wykonano fizycznego uruchomienia, testu stabilności
+ani pomiarów temperatury. Pliki służą wykonaniu i sprawdzeniu prototypu.
+
+PRZED WYKONANIEM I URUCHOMIENIEM
+Fazowanie złącza wymaga uzgodnienia z CAM: końce styków zachowują odstęp
+0,840029 mm od wsuwanej krawędzi. Nie przyjmować automatycznie fazy 30°.
+Szczegóły: JLCPCB/00_CZYTAJ_PRZED_ZAMOWIENIEM.txt.
+Do przygotowania pozostaje wsad BETA. W oryginalnym UCF przypisania
+A13/A14 są zamienione względem pinów 12/13 PCB. Raport wskazuje dokładne
+miejsca. Wsady ALFA nie są zamienne z tym rdzeniem BETA.
+
+ZAWARTOŚĆ
+KiCad/ — aktualny projekt, schemat, PCB, lokalne biblioteki i modele.
+Schemat/ — PDF i PNG aktualnego schematu.
+Podglad/ — widoki 2D/3D i rysunek mechaniczny. Model obwiedni Pi 4B jest
+poglądowy; przedstawiona wysokość nie zastępuje doboru rzeczywistego
+złącza GPIO i dystansów.
+Gerber/ — aktualne warstwy i wiercenia.
+JLCPCB/PCB/ — ZIP Gerber do importu przy zamówieniu samej PCB.
+JLCPCB/PCBA/ — BOM i CPL 15 SMT, opis elementów ręcznych i zworek.
+BOM/ — edytowalny XLSX i CSV zgodny z nowym wariantem.
+iBOM/ — samodzielny interaktywny wykaz elementów do przeglądarki.
+Weryfikacja/ — raporty CAD, mapowanie złączy i zgodność rdzenia.
+Zrodla_i_licencje/ — oryginalne źródła, autorstwo i licencje.
+Historia/ — poprzedni komplet SMD2000 ALFA R06, wyłącznie archiwum.
+Skrypty/ — skrypty eksportu i dokumentacji użyte dla tego wydania.
+
+Do fabryki należy przekazać właściwy ZIP Gerber, a nie cały MASTER.
+Nie mieszać warstw różnych wersji.
+Końcowy PCB SHA256: e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9

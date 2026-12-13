@@ -1,0 +1,14 @@
+{
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "native_geometry_baseline": "approved R06; geometry matched within0.0001mm in Weryfikacja/GEOMETRY_FINAL.json",
+  "reference_report_sha256": "7e05c99b48649cd39fe2718a928f907a2fbe3a89f801c8600e37c7d189ee7ed6",
+  "source_ports": "official Raspberry Pi DXF/PDF via archived R06 audit",
+  "height_mm": 68.330782,
+  "cpu_to_socket_mm": 23,
+  "ports_clearance_mm": 1.65,
+  "mount_pitch_mm": [
+    58,
+    49
+  ],
+  "holes_mm": 2.8
+}

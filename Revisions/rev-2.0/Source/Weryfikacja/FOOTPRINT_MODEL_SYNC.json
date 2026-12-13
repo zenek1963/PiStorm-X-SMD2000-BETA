@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "pcb_unchanged": true,
+  "footprints": [
+    {
+      "reference": "J2",
+      "local_footprint": "J2_PinSocket_2x20_P2.54mm_Vertical",
+      "file_sha256": "421b8dfec886949e60f23e2b9c7abb23c18dfda0a43aeb9666b276e69ed330b4"
+    },
+    {
+      "reference": "J5",
+      "local_footprint": "J5_PinHeader_1x02_P2.54mm_Vertical",
+      "file_sha256": "1539555df0817b912781c89d30ef96f97c500c8d65d88614b171721ac336e788"
+    }
+  ],
+  "normalization": "Duplicate each live footprint; flip to F.Cu, orientation0,position0, clear nets; save using native KiCad plugin. Modelpaths andlocal graphicaldefinitions retained."
+}

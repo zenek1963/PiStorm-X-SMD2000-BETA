@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "baseline_sha256": "3cc4a055d18342f5ff55b7f77dc84f7fa87d4306843ddf5cd7b2d272aa63b6b3",
+  "added_laminate_area_mm2": 1159.9249671303855,
+  "removed_old_laminate_area_mm2": 0.0,
+  "added_laminate_area_for_rule_coverage_mm2": 1159.858953643099,
+  "all_added_laminate_has_no_copper": true,
+  "all_added_laminate_keepout_on_all_four_layers": true,
+  "all_existing_zone_fills_present": true,
+  "copper_layers_checked": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "layers_with_zone_fills": [
+    "F.Cu",
+    "B.Cu",
+    "In1.Cu"
+  ],
+  "unfilled_zones": [],
+  "actual_copper_violations": [],
+  "rule_area_coverage": [
+    {
+      "layer": "F.Cu",
+      "eligible_rule_areas": [
+        "R06_PI4B_BLANK_SUPPORT_ALL_CU",
+        "H1_R3_COPPER_EXCLUSION",
+        "H2_R3_COPPER_EXCLUSION"
+      ],
+      "uncovered_area_mm2_raw": 4.59942955e-05,
+      "uncovered_area_mm2_with_1um_boundary_tolerance": 0.0,
+      "covered": true
+    },
+    {
+      "layer": "In1.Cu",
+      "eligible_rule_areas": [
+        "R06_PI4B_BLANK_SUPPORT_ALL_CU",
+        "H1_R3_COPPER_EXCLUSION",
+        "H2_R3_COPPER_EXCLUSION"
+      ],
+      "uncovered_area_mm2_raw": 4.59942955e-05,
+      "uncovered_area_mm2_with_1um_boundary_tolerance": 0.0,
+      "covered": true
+    },
+    {
+      "layer": "In2.Cu",
+      "eligible_rule_areas": [
+        "R06_PI4B_BLANK_SUPPORT_ALL_CU",
+        "H1_R3_COPPER_EXCLUSION",
+        "H2_R3_COPPER_EXCLUSION"
+      ],
+      "uncovered_area_mm2_raw": 4.59942955e-05,
+      "uncovered_area_mm2_with_1um_boundary_tolerance": 0.0,
+      "covered": true
+    },
+    {
+      "layer": "B.Cu",
+      "eligible_rule_areas": [
+        "R06_PI4B_BLANK_SUPPORT_ALL_CU",
+        "H1_R3_COPPER_EXCLUSION",
+        "H2_R3_COPPER_EXCLUSION"
+      ],
+      "uncovered_area_mm2_raw": 4.59942955e-05,
+      "uncovered_area_mm2_with_1um_boundary_tolerance": 0.0,
+      "covered": true
+    }
+  ],
+  "checked_shapes": {
+    "pads": 476,
+    "tracks": 2552,
+    "vias": 1220,
+    "filled_zones": 4
+  },
+  "pcb_unchanged": true,
+  "method": "Native KiCad new-outline minus original-outline; intersection against all pads, tracks, vias and filled-zone polygons on F.Cu/In1.Cu/In2.Cu/B.Cu. NPTH pads are mechanical and skipped. Actual copper test includes the entire raw added region including mechanical exception disks. Rule coverage alone allows a 1um envelope at the original perimeter and keepout boundary to avoid classifying SaveBoard arc-rounding slivers as new laminate.",
+  "boundary_tolerance_mm": 0.001,
+  "actual_copper_polygon_error_mm": 0.001
+}

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1800" viewBox="-8 -44 171 134">
+<rect x="-8" y="-44" width="171" height="134" fill="#f5f7fa"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif}</style>
+<defs><clipPath id="pcb"><path d="M 49.30033 -17.21 A 0.6349699999999956 0.6349699999999956 0 0 1 49.93533 -17.845 L 113.66533 -17.845 A 0.6350000007086595 0.6350000007086595 0 0 1 114.30033 -17.21 L 114.30033 0.635 L 114.30033 47.350782 A 0.6350300002551065 0.6350300002551065 0 0 1 113.66533 47.985782 L 3.30233 47.985782 A 0.6350020000000001 0.6350020000000001 0 0 1 2.66733 47.350782 L 2.667 34.020735 L 0.0 31.353735 L 0.0 0.0 L 48.66533 0.0 A 0.6350000038582677 0.6350000038582677 0 0 0 49.30033 -0.635 L 49.30033 -17.21 Z"/></clipPath><marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M10 0L0 5L10 10Z" fill="#b34234"/></marker></defs>
+<rect x="-4" y="-40" width="162" height="15" rx="1.5" fill="#17374d"/>
+<text x="0" y="-33.5" font-size="3.7" fill="white" font-weight="bold" text-anchor="start">PISTORM X SMD2000  /  REV. 2.0</text>
+<text x="0" y="-28.3" font-size="2.45" fill="#d7e8ef" font-weight="normal" text-anchor="start">Mechanika R06 zachowana · BETA + SRAM · cztery podparcia Pi 4B</text>
+<text x="1" y="-21.6" font-size="2.0" fill="#627586" font-weight="normal" text-anchor="start">Widok TOP. Pi 4B ma elementy skierowane do płytki PiStorma.</text>
+<path d="M 49.30033 -17.21 A 0.6349699999999956 0.6349699999999956 0 0 1 49.93533 -17.845 L 113.66533 -17.845 A 0.6350000007086595 0.6350000007086595 0 0 1 114.30033 -17.21 L 114.30033 0.635 L 114.30033 47.350782 A 0.6350300002551065 0.6350300002551065 0 0 1 113.66533 47.985782 L 3.30233 47.985782 A 0.6350020000000001 0.6350020000000001 0 0 1 2.66733 47.350782 L 2.667 34.020735 L 0.0 31.353735 L 0.0 0.0 L 48.66533 0.0 A 0.6350000038582677 0.6350000038582677 0 0 0 49.30033 -0.635 L 49.30033 -17.21 Z" fill="#dce7ed"/>
+<rect x="48" y="-18" width="67" height="18.3" fill="#c7e9dc" clip-path="url(#pcb)"/>
+<path d="M 49.30033 -17.21 A 0.6349699999999956 0.6349699999999956 0 0 1 49.93533 -17.845 L 113.66533 -17.845 A 0.6350000007086595 0.6350000007086595 0 0 1 114.30033 -17.21 L 114.30033 0.635 L 114.30033 47.350782 A 0.6350300002551065 0.6350300002551065 0 0 1 113.66533 47.985782 L 3.30233 47.985782 A 0.6350020000000001 0.6350020000000001 0 0 1 2.66733 47.350782 L 2.667 34.020735 L 0.0 31.353735 L 0.0 0.0 L 48.66533 0.0 A 0.6350000038582677 0.6350000038582677 0 0 0 49.30033 -0.635 L 49.30033 -17.21 Z" stroke="#17374d" stroke-width=".28" fill="none"/>
+<rect x="49.30033" y="-17.845" width="85" height="56" rx="3" fill="#13846c" fill-opacity=".04" stroke="#13846c" stroke-width=".3" stroke-dasharray="1.5 .6"/>
+<polygon points="137.30033,-15.415 119.60033,-15.415 119.60033,-2.2749999999999986 137.30033,-2.2749999999999986 137.30033,-16.195 136.80033,-16.195 136.80033,-15.415" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<polygon points="137.30033,-2.2749999999999986 137.30033,-1.4949999999999974 136.80033,-1.4949999999999974 136.80033,-2.2749999999999986" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<text x="128.45033" y="-8.044999999999998" font-size="2.4" fill="#b34234" font-weight="bold" text-anchor="middle">USB 2</text>
+<polygon points="137.30033,15.725000000000001 137.30033,2.585000000000001 119.80033,2.585000000000001 119.80033,15.725000000000001 137.30033,15.725000000000001 137.30033,16.405 137.00033000000002,16.405 137.00033000000002,15.725000000000001" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<polygon points="137.30033,2.585000000000001 137.30033,1.9050000000000011 137.00033000000002,1.9050000000000011 137.00033000000002,2.585000000000001" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<text x="128.55033" y="9.955000000000002" font-size="2.4" fill="#b34234" font-weight="bold" text-anchor="middle">USB 3</text>
+<polygon points="137.30033,20.15 137.30033,35.660000000000004 115.95033000000001,35.660000000000004 115.95033000000001,20.15 137.30033,20.15" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<text x="126.62533" y="28.705000000000002" font-size="2.4" fill="#b34234" font-weight="bold" text-anchor="middle">RJ45</text>
+<polygon points="56.17533,-19.095 64.82533000000001,-19.095 64.82533000000001,-11.694999999999999 56.17533,-11.694999999999999" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<polygon points="72.20033000000001,-18.674999999999997 72.20033000000001,-11.325 78.40033,-11.325 78.40033,-18.674999999999997 72.20033000000001,-18.674999999999997 71.70033000000001,-19.174999999999997 71.70033000000001,-19.275 78.90033,-19.275 78.90033,-19.174999999999997 78.40033,-18.674999999999997" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<polygon points="85.70033000000001,-18.674999999999997 85.70033000000001,-11.325 91.90033,-11.325 91.90033,-18.674999999999997 85.70033000000001,-18.674999999999997 85.20033000000001,-19.174999999999997 85.20033000000001,-19.275 92.40033,-19.275 92.40033,-19.174999999999997 91.90033,-18.674999999999997" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<polygon points="100.30033,-20.345 106.30033,-20.345 106.30033,-17.845 100.30033,-17.845 100.30033,-20.345" fill="#d87964" fill-opacity=".3" stroke="#b34234" stroke-width=".16"/>
+<rect x="111.06150000000001" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="108.5215" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="105.98150000000001" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="103.4415" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="100.9015" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="98.3615" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="95.8215" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="93.28150000000001" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="90.7415" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="88.20150000000001" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="85.6615" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="83.1215" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="80.5815" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="78.0415" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="75.50150000000001" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="72.9615" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="70.42150000000001" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="67.8815" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="65.34150000000001" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="62.8015" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="60.2615" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="57.7215" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="55.1815" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="52.6415" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="50.101499999999994" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="47.561499999999995" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="45.021499999999996" y="40.146377" width="1.5494" height="6.999376" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="42.4815" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="39.9415" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="37.4015" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="34.8615" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="32.3215" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="29.7815" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="27.241500000000002" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="24.7015" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="22.1615" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="19.6215" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="17.081500000000002" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="14.541500000000001" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="12.0015" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="9.461500000000001" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="6.9215" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="4.3815" y="40.120951" width="1.5494" height="6.999402" rx=".7" fill="#d4b264" stroke="#9b7a35" stroke-width=".06"/>
+<rect x="56.40033" y="32.114999" width="50.8" height="5.08" fill="#1e3c4d"/>
+<circle cx="57.67033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="57.67033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="60.21033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="60.21033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="62.75033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="62.75033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="65.29033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="65.29033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="67.83033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="67.83033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="70.37033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="70.37033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="72.91033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="72.91033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="75.45033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="75.45033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="77.99033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="77.99033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="80.53033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="80.53033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="83.07033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="83.07033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="85.61033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="85.61033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="88.15033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="88.15033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="90.69033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="90.69033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="93.23033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="93.23033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="95.77033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="95.77033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="98.31033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="98.31033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="100.85033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="100.85033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="103.39033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="103.39033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="105.93033" cy="33.384999" r=".44" fill="#dfc881"/>
+<circle cx="105.93033" cy="35.924999" r=".44" fill="#dfc881"/>
+<circle cx="52.80033" cy="34.655" r="3" fill="none" stroke="#13846c" stroke-width=".13" stroke-dasharray=".5 .5"/>
+<circle cx="52.80033" cy="34.655" r="1.4" fill="white" stroke="#13846c" stroke-width=".22"/>
+<text x="52.80033" y="30.555" font-size="1.9" fill="#13846c" font-weight="bold" text-anchor="middle">H1</text>
+<circle cx="110.80033" cy="34.655" r="3" fill="none" stroke="#13846c" stroke-width=".13" stroke-dasharray=".5 .5"/>
+<circle cx="110.80033" cy="34.655" r="1.4" fill="white" stroke="#13846c" stroke-width=".22"/>
+<text x="110.80033" y="30.555" font-size="1.9" fill="#13846c" font-weight="bold" text-anchor="middle">H2</text>
+<circle cx="52.80033" cy="-14.345" r="3" fill="none" stroke="#13846c" stroke-width=".13" stroke-dasharray=".5 .5"/>
+<circle cx="52.80033" cy="-14.345" r="1.4" fill="white" stroke="#13846c" stroke-width=".22"/>
+<text x="52.80033" y="-8.945" font-size="1.9" fill="#13846c" font-weight="bold" text-anchor="middle">H3</text>
+<circle cx="110.80033" cy="-14.345" r="3" fill="none" stroke="#13846c" stroke-width=".13" stroke-dasharray=".5 .5"/>
+<circle cx="110.80033" cy="-14.345" r="1.4" fill="white" stroke="#13846c" stroke-width=".22"/>
+<text x="110.80033" y="-8.945" font-size="1.9" fill="#13846c" font-weight="bold" text-anchor="middle">H4</text>
+<text x="57.67" y="30" font-size="2" fill="#17374d" font-weight="bold" text-anchor="middle">1</text>
+<text x="81.8" y="28.2" font-size="2.3" fill="#17374d" font-weight="bold" text-anchor="middle">GPIO 2 × 20</text>
+<text x="81.8" y="-5.5" font-size="2.6" fill="#13846c" font-weight="bold" text-anchor="middle">PUSTY LAMINAT</text>
+<text x="81.8" y="-1.7" font-size="2" fill="#13846c" font-weight="normal" text-anchor="middle">bez miedzi i elementów</text>
+<text x="5" y="9" font-size="3.5" fill="#17374d" font-weight="bold" text-anchor="start">PISTORM X</text>
+<text x="5" y="14" font-size="3.5" fill="#17374d" font-weight="bold" text-anchor="start">SMD2000</text>
+<text x="5" y="20" font-size="2.8" fill="#17374d" font-weight="bold" text-anchor="start">REV. 2.0</text>
+<text x="81.8" y="7.3" font-size="3.0" fill="#13846c" font-weight="bold" text-anchor="middle">Raspberry Pi 4B</text>
+<text x="81.8" y="11.3" font-size="2.1" fill="#13846c" font-weight="normal" text-anchor="middle">obrys PCB: 85 × 56 mm</text>
+<text x="4" y="28" font-size="2.6" fill="#17374d" font-weight="bold" text-anchor="start">← FRONT</text>
+<line x1="52.80033" y1="16.9" x2="110.80033" y2="16.9" stroke="#b34234" stroke-width="0.2" stroke-dasharray="" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="81.8" y="15.2" font-size="2.4" fill="#b34234" font-weight="bold" text-anchor="middle">58 mm</text>
+<line x1="44" y1="-14.345" x2="51" y2="-14.345" stroke="#627586" stroke-width="0.15" stroke-dasharray=""/>
+<line x1="44" y1="34.655" x2="51" y2="34.655" stroke="#627586" stroke-width="0.15" stroke-dasharray=""/>
+<line x1="45" y1="-14.345" x2="45" y2="34.655" stroke="#b34234" stroke-width="0.2" stroke-dasharray="" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<g transform="translate(42.8 10.1) rotate(-90)"><text x="0" y="0" font-size="2.4" fill="#b34234" font-weight="bold" text-anchor="middle">49 mm</text></g>
+<line x1="114.30033" y1="38" x2="114.30033" y2="59" stroke="#b34234" stroke-width="0.15" stroke-dasharray=".6 .5"/>
+<line x1="137.30033" y1="36" x2="137.30033" y2="59" stroke="#b34234" stroke-width="0.15" stroke-dasharray=".6 .5"/>
+<line x1="114.30033" y1="54" x2="137.30033" y2="54" stroke="#b34234" stroke-width="0.2" stroke-dasharray="" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="125.80033" y="52.4" font-size="2.7" fill="#b34234" font-weight="bold" text-anchor="middle">23,000 mm</text>
+<text x="113.30033" y="59" font-size="1.8" fill="#b34234" font-weight="bold" text-anchor="end">prawa krawędź złącza CPU</text>
+<text x="138.30033" y="59" font-size="1.8" fill="#b34234" font-weight="bold" text-anchor="start">czoło gniazd</text>
+<text x="4" y="53" font-size="2.4" fill="#17374d" font-weight="bold" text-anchor="start">Złącze CPU SLOT: geometria R06</text>
+<line x1="106.3" y1="-20.345" x2="147" y2="-20.345" stroke="#b34234" stroke-width="0.13" stroke-dasharray=".6 .5"/>
+<line x1="114.30033" y1="47.985782" x2="147" y2="47.985782" stroke="#b34234" stroke-width="0.13" stroke-dasharray=".6 .5"/>
+<line x1="145" y1="-20.345" x2="145" y2="47.985782" stroke="#b34234" stroke-width="0.2" stroke-dasharray="" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<g transform="translate(149 13.82) rotate(-90)"><text x="0" y="0" font-size="2.4" fill="#b34234" font-weight="bold" text-anchor="middle">68,330782 mm  /  MAX 70 mm</text></g>
+<rect x="-3" y="64" width="161" height="11" rx="1" fill="#e2efe9"/>
+<text x="1" y="68.6" font-size="2.5" fill="#13846c" font-weight="bold" text-anchor="start">4 × otwór Ø2,8 mm NPTH  ·  rozstaw 58 × 49 mm  ·  strefy bez miedzi R3</text>
+<text x="1" y="72.4" font-size="2.05" fill="#13846c" font-weight="normal" text-anchor="start">Prawa krawędź PCB pozostaje 1,65 mm przed korpusem RJ45. Podpory nie wchodzą pod USB/RJ45.</text>
+<text x="1" y="80.3" font-size="2.25" fill="#17374d" font-weight="bold" text-anchor="start">Dystanse M2,5: cztery równe, dopasowane do rzeczywiście wybranego gniazda GPIO.</text>
+<text x="1" y="84.2" font-size="2.0" fill="#627586" font-weight="normal" text-anchor="start">Weryfikacja XY na podstawie natywnego PCB i oficjalnego DXF Pi 4B. Wysokość montażu wymaga przymiarki.</text>
+<text x="158" y="88" font-size="1.6" fill="#627586" font-weight="normal" text-anchor="end">PCB SHA-256: e8a6f248a8e05badd6bc…</text>
+</svg>

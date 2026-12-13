@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "PiStormXSMD2000_Beta_Local")(type "KiCad")(uri "${KIPRJMOD}/libraries/PiStormXSMD2000_Beta_Local.pretty")(options "")(descr "Exact local footprints for integrated SMD2000 BETA"))
+)

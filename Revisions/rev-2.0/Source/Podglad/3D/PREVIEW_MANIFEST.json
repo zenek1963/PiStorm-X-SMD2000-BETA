@@ -1,0 +1,228 @@
+{
+  "source_pcb": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/PISTORM_X_SMD2000_BETA.kicad_pcb",
+  "source_pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "production_unchanged": true,
+  "actual_component_models": 18,
+  "model_assets": [
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "relative": "Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "sha256": "b32308968ffd4e0f1977f9dbfbae4265f538e8c4b56d8e82ca2478104c3d4b55"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+      "relative": "Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+      "sha256": "f962eac1ed2e8bd4f18f794110047455cbd8056419cbd2b9a94e09a8bdc60158"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "relative": "Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "sha256": "0660db668a3a32b983ec7b1527316a990bb26bea8773d43e2522b7f80d0f4a1f"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.wrl",
+      "relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.wrl",
+      "sha256": "5991e49d5b3fdf2a5f9af5679340b2c6489f3d29a40318262c9a9331df69777e"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "relative": "Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "sha256": "90c80aa0b6c92e78150c007ad67241a85932133b7f705b8e5a7f85b6f0a11d7f"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "relative": "Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "relative": "Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0"
+    },
+    {
+      "source": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/KiCad/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "relative": "Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    }
+  ],
+  "main_scene": "PISTORM_X_SMD2000_BETA_REV2_0_3D_ONLY.kicad_pcb",
+  "main_scene_changes": "Portable model paths and black/white display colours only; ENIG agrees with the native production finish. Physical layer thicknesses, electrical geometry, pads, silk and footprint poses remain identical.",
+  "assembly_scene": "PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_3D_ONLY.kicad_pcb",
+  "assembly_scene_changes": "Adds a separate illustrative Pi4B XY-envelope CAD model and equal-height spacers. Z gap11.04mm is illustrative, not an approved connector selection.",
+  "2D_stage": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/analysis/mechanics/view_stage_e8a6f248a8e0/2D_VIEW_ONLY.kicad_pcb",
+  "2D_changes": "Only fabrication-layer duplicate labels/values hidden. Actual front/back silkscreen is unchanged. Back view is physically mirrored.",
+  "native3D": [
+    {
+      "file": "PISTORM_X_SMD2000_BETA_REV2_0_TOP_3D.png",
+      "size": [
+        2384,
+        1768
+      ],
+      "sha256": "66629ca70b77050f481285568735d7636c5a6e0db200c1031d26b42b3e4e252f",
+      "render_command": [
+        "kicad-cli",
+        "pcb",
+        "render",
+        "--width",
+        "2400",
+        "--height",
+        "1800",
+        "--side",
+        "top",
+        "--background",
+        "transparent",
+        "--quality",
+        "basic",
+        "--zoom",
+        "1.1",
+        "--rotate",
+        "28,0,-18",
+        "--output",
+        "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_TOP_3D.png",
+        "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_3D_ONLY.kicad_pcb"
+      ]
+    },
+    {
+      "file": "PISTORM_X_SMD2000_BETA_REV2_0_BOTTOM_3D.png",
+      "size": [
+        2384,
+        1768
+      ],
+      "sha256": "08cdf608439657fbe6ae4c927286d68900615afa5c3aa9574a953cf6fc0a2951",
+      "render_command": [
+        "kicad-cli",
+        "pcb",
+        "render",
+        "--width",
+        "2400",
+        "--height",
+        "1800",
+        "--side",
+        "bottom",
+        "--background",
+        "transparent",
+        "--quality",
+        "basic",
+        "--zoom",
+        "1.1",
+        "--rotate",
+        "28,0,-18",
+        "--output",
+        "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_BOTTOM_3D.png",
+        "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_3D_ONLY.kicad_pcb"
+      ]
+    },
+    {
+      "file": "PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_TOP_3D.png",
+      "size": [
+        2384,
+        1768
+      ],
+      "sha256": "d0486f87c31aa6163f789529b6fa5c6cd1c5314d1ea41f1246a9c0f8693c56a7",
+      "render_command": [
+        "kicad-cli",
+        "pcb",
+        "render",
+        "--width",
+        "2400",
+        "--height",
+        "1800",
+        "--side",
+        "top",
+        "--background",
+        "transparent",
+        "--quality",
+        "basic",
+        "--zoom",
+        ".75",
+        "--rotate",
+        "28,0,-18",
+        "--output",
+        "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_TOP_3D.png",
+        "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/3D/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_ENVELOPE_3D_ONLY.kicad_pcb"
+      ]
+    }
+  ],
+  "native2D": [
+    {
+      "file": "PISTORM_X_SMD2000_BETA_REV2_0_TOP_2D.png",
+      "sha256": "fa17342b80d0612d65e9aa1bd6a458299708832e225539f530b20182d10e167f",
+      "svg_sha256": "aa29f3f2b43e5737ecdf406db635518a5ddbdfec4d9ac26ef21269078a696d5b"
+    },
+    {
+      "file": "PISTORM_X_SMD2000_BETA_REV2_0_BOTTOM_2D.png",
+      "sha256": "5ee34fac9a5ab492ef818780983816f5c49548c2bb2976ad86a724044160eaef",
+      "svg_sha256": "2004879cd8d886e1d0734bb9665975881d5bda8dc86e082645c8169b4d986d26"
+    }
+  ],
+  "contact_sheet": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/PISTORM_X_SMD2000_BETA_REV2_0_PODGLAD_3D.png",
+  "assembly_sheet": {
+    "file": "/workspace/scratch/4ef0d624887b/smd2000_beta_20261201/output/PISTORM_X_SMD2000_BETA_REV2_0/Podglad/PISTORM_X_SMD2000_BETA_REV2_0_PI4B_MECHANIKA_3D.png",
+    "sha256": "f92dde48dbcd2a3cd97b6200b38384e12f334324983557fd1ed5c336594fcfa7",
+    "height_illustrative_mm": 11.04
+  },
+  "visual_review": {
+    "status": "PASS",
+    "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+    "reviewed": [
+      "Refreshed native TOP/BOTTOM3D contact sheet",
+      "Refreshed mechanical XY drawing with current PCB SHA"
+    ],
+    "notes": [
+      "Only two model filenames changed in production; component geometry and poses are byte-identical.",
+      "All scenes and2D/3D outputs regenerated from the final PCB.",
+      "All18 main-PCB model references resolve through KIPRJMOD to local assets.",
+      "Pi4B assembly keeps its explicit illustrative11.04mm mounting-height label."
+    ]
+  }
+}

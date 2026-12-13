@@ -1,0 +1,152 @@
+{
+  "source_sha256": {
+    "pcb": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+    "schematic": "e8c0dab1dc816162a479f7d9a6ce95ca858d119d99673e5cc4acc143437fd3e6"
+  },
+  "drc": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "erc_violations": 0,
+  "gerbers": [
+    {
+      "name": "PISTORM_X_SMD2000_BETA-B_Cu.gbr",
+      "file_function": [
+        "Copper,L4,Bot"
+      ],
+      "sha256": "e73d8e1bef3be2a93c9bf253f6f96036e69d4c8dbbcab0aa7c083b268e7dd53d",
+      "bytes": 340157
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-B_Mask.gbr",
+      "file_function": [
+        "Soldermask,Bot"
+      ],
+      "sha256": "c3cbbca12b4b77e5e6b0eaa1e02f9cb5b3419b249d9fd5bc4224ad40e2eb01e9",
+      "bytes": 8865
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-B_Paste.gbr",
+      "file_function": [
+        "Paste,Bot"
+      ],
+      "sha256": "272de95d78377b50eac8882fde60925fc1a30d21b05e3cdb5aa18f150eaf0bbd",
+      "bytes": 4748
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-B_Silkscreen.gbr",
+      "file_function": [
+        "Legend,Bot"
+      ],
+      "sha256": "39ea2ee0ee1d6393bc775d5289a4cd7baf2225b1a9c75ef4bd075f1abd4802c4",
+      "bytes": 88690
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-Edge_Cuts.gbr",
+      "file_function": [
+        "Profile,NP"
+      ],
+      "sha256": "18aa3c163060ce03bbc6808bd2a84b405bd9f79a4314cfd75f342e60e80277d1",
+      "bytes": 1234
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-F_Cu.gbr",
+      "file_function": [
+        "Copper,L1,Top"
+      ],
+      "sha256": "fb39082bbe9f36bcb46c3de5d1b6990a7ebe75204f73fe2e031e1353b82d403a",
+      "bytes": 306695
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-F_Mask.gbr",
+      "file_function": [
+        "Soldermask,Top"
+      ],
+      "sha256": "bd4ce36194093a75146c695c20df323214078f9c6734a7c7b5cc686814c10816",
+      "bytes": 7804
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-F_Paste.gbr",
+      "file_function": [
+        "Paste,Top"
+      ],
+      "sha256": "21d4d7242973247b47fe855742f650a9941eec1e88f0b6cd2d596b80477d3540",
+      "bytes": 3091
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-F_Silkscreen.gbr",
+      "file_function": [
+        "Legend,Top"
+      ],
+      "sha256": "bdcdec5e9aca50bc9488261955a194b17fd6b9b0a2508a61d4009747dc9bf4ec",
+      "bytes": 309483
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-In1_Cu.gbr",
+      "file_function": [
+        "Copper,L2,Inr"
+      ],
+      "sha256": "7c5a71b9c9854c10c5dae2ca9d3c5bd2203b88dcca52eaef37f3242ca8cbc87c",
+      "bytes": 240916
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-In2_Cu.gbr",
+      "file_function": [
+        "Copper,L3,Inr"
+      ],
+      "sha256": "12979f7d54106786ad3d6ee1175c7948c24fcbe080d95d37fd9cc4fc898f4ad7",
+      "bytes": 39214
+    }
+  ],
+  "drills": [
+    {
+      "name": "PISTORM_X_SMD2000_BETA-NPTH.drl",
+      "plated": false,
+      "holes": 4,
+      "tools_mm": {
+        "1": 2.8
+      },
+      "sha256": "5b7808f62caceaca7951c7e414c87f64c5719606c1cfa599e895962b648d047a"
+    },
+    {
+      "name": "PISTORM_X_SMD2000_BETA-PTH.drl",
+      "plated": true,
+      "holes": 353,
+      "tools_mm": {
+        "1": 0.4,
+        "2": 1.0
+      },
+      "sha256": "f3749caaabcf9942740684def2e714e5588f55842c40cc55fcc596751859a4ba"
+    }
+  ],
+  "native_holes": 357,
+  "CAM_holes": 357,
+  "drills_match_native_within_export_precision": true,
+  "drill_coordinate_grid_mm": 0.001,
+  "drill_coordinate_tolerance_mm": 0.000501,
+  "maximum_drill_axis_error_mm": 0.0005000000000023874,
+  "copper_layers": 4,
+  "thickness_mm": 1.6,
+  "SMT_refs": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "R1",
+    "R2",
+    "U1",
+    "U2",
+    "U4"
+  ],
+  "SMT_top": 8,
+  "SMT_bottom": 7,
+  "board_source_unchanged": true,
+  "LCSC_selection": "Blank intentionally; exact parts and assembly rotations require manufacturer catalog review. No order submitted."
+}

@@ -1,0 +1,16 @@
+{
+  "pcb_sha256": "e8a6f248a8e05badd6bcc9b66faf2c79d8526428b729a37fd45568978ab3cdc9",
+  "outer_nonfeed_copper_limit_y_mm": 39.0,
+  "inner_track_center_limit_y_mm": 39.7,
+  "actual_inner_track_center_y_max_mm": 39.65,
+  "actual_inner_copper_y_max_mm": 39.74,
+  "actual_min_clearance_inner_to_contacts_mm": 0.38095099999999604,
+  "inner_track_copper_limit_y_mm": 39.820951,
+  "minimum_clearance_to_earliest_contact_mm": 0.3,
+  "no_via_zone_starts_y_mm": 39,
+  "actual_pad_top_y_mm": 40.120951,
+  "max_via_copper_y_mm": 38.9,
+  "allowed_connector_feed_segments": 215,
+  "violations": [],
+  "passed": true
+}

@@ -1,0 +1,34 @@
+PISTORM X SMD2000 — REV. 2.0 — BETA + SRAM
+
+PODSTAWOWE PODGLĄDY
+TOP_3D.png i BOTTOM_3D.png są natywnymi renderami KiCad rzeczywistej płytki
+z modelami obudów części. Aktualny PCB i jego SHA-256 wskazuje PREVIEW_MANIFEST.json.
+U4: SRAM TSOP-I-48; U1: CPLD TQFP-100; U2: AMS1117-3.3 SOT-223.
+J2 jest gniazdem żeńskim 2×20 na stronie TOP. Opcjonalne listwy JTAG J3
+oraz zasilania J5 pokazano od spodu; rzeczywista obsada zależy od montażu.
+
+Scena *_3D_ONLY.kicad_pcb zachowuje geometrię płytki, miedzi, padów i nadruku.
+Zmienia jedynie ścieżki do dołączonych modeli oraz prezentacyjne kolory. Powłoka ENIG odpowiada wykończeniu produkcyjnemu; grubości warstw
+zachowano z projektu produkcyjnego. Produkcyjny projekt jest w katalogu KiCad/, a nie w Podglad/.
+Modele obudów nie zastępują danych konkretnego zakupionego złącza.
+
+DODATKOWA SCENA PI 4B
+Pliki z PI4B_ENVELOPE pokazują uproszczony model mechaniczny: obrys laminatu
+Raspberry Pi 4B, cztery otwory, obwiednie gniazd i cztery jednakowe dystanse.
+Współrzędne XY pochodzą z oficjalnego rysunku/DXF Raspberry Pi, dołączonego
+w Dokumentacja/Mechanika/. Nie jest to pełny model elektroniki Raspberry Pi.
+
+Odstęp między zwróconymi ku sobie powierzchniami PCB przyjęto w tym widoku
+wyłącznie ilustracyjnie jako 11,04 mm. To nie jest zatwierdzona długość dystansów
+ani wynik fizycznej przymiarki. Cztery równe dystanse M2,5 należy dobrać do
+rzeczywiście użytego połączenia GPIO. Nie należy dociągać PCB śrubami do
+niepasujących dystansów. Wymiary złączy i gniazd nie obejmują wtyków przewodów.
+
+RYSUNEK MECHANICZNY
+W Podglad/ jest osobny wymiarowy SVG i PNG: zachowane 23 mm od prawej krawędzi
+złącza CPU do czoła gniazd Pi 4B, otwory w rozstawie 58×49 mm i obwiednia XY
+68,330782 mm (poniżej limitu 70 mm). Audyty w Weryfikacja/ sprawdzają geometrię
+oraz brak miedzi w przedłużeniu i przy mocowaniach.
+
+Licencje i pochodzenie modeli są dołączone do katalogu models/ oraz do
+Zrodla_i_licencje/. Kolory podglądu nie określają parametrów zamówienia PCB.
